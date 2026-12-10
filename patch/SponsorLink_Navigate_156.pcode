@@ -1,0 +1,211 @@
+            trait method QName(PrivateNamespace("*","53"),"Navigate")
+               dispid 0
+               method
+                  name null
+                  flag NEED_ACTIVATION
+                  param QName(PackageNamespace("flash.events"),"Event")
+                  returns QName(PackageNamespace(""),"void")
+                  
+                  body
+                     maxstack 8
+                     localcount 6
+                     initscopedepth 5
+                     maxscopedepth 10
+                     trait slot QName(PackageInternalNs("ColonyCommon"),"e")
+                        slotid 1
+                        type QName(PackageNamespace("flash.events"),"Event")
+                     end ; trait
+                     trait slot QName(PackageInternalNs("ColonyCommon"),"dialog")
+                        slotid 2
+                        type QName(PackageNamespace("Colony.Objects"),"Link_Window")
+                     end ; trait
+                     
+                     code
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","53"),"m_name")
+                        pushstring "selectLevelMoreGames"
+                        equals
+                        iffalse codex_skip
+                        getlex QName(PackageNamespace("flash.external"),"ExternalInterface")
+                        pushstring "openCodex"
+                        callproperty QName(PackageNamespace(""),"call"), 1
+                        returnvoid
+                     codex_skip:
+                        pushfalse
+                        pushtrue
+                        swap
+                        jump ofs000f
+                        getlocal0
+                        getglobalscope
+                        inclocal_i 2
+                        greaterthan
+                        setlocal 4
+                        setlocal3
+               ofs000f:
+                        setlocal 4
+                        setlocal 5
+                        getlocal0
+                        pushscope
+                        newactivation
+                        dup
+                        setlocal2
+                        pushscope
+                        getscopeobject 1
+                        getlocal 4
+                        dup
+                        iffalse ofs0025
+                        pop
+                        getlocal3
+                        convert_b
+               ofs0025:
+                        iftrue ofs0037
+                        pushnull
+                        coerce QName(PackageNamespace("Colony.Objects"),"Link_Window")
+                        setslot 2
+                        getlocal 5
+                        iffalse ofs003a
+                        getscopeobject 1
+               ofs0037:
+                        getlocal1
+                        setslot 1
+               ofs003a:
+                        findpropstrict QName(PackageNamespace("flash.net"),"navigateToURL")
+                        findpropstrict QName(PackageNamespace("flash.net"),"URLRequest")
+                        getlex QName(PrivateNamespace("*","53"),"href")
+                        constructprop QName(PackageNamespace("flash.net"),"URLRequest"), 1
+                        pushstring "_blank"
+                        callpropvoid QName(PackageNamespace("flash.net"),"navigateToURL"), 2
+                        getlocal 5
+                        iffalse ofs0149
+               ofs0054:
+                        jump ofs0139
+               ofs0058:
+                        getlocal0
+                        pushscope
+                        getlocal2
+                        pushscope
+                        newcatch 0
+                        dup
+                        setlocal3
+                        dup
+                        pushscope
+                        swap
+                        setslot 1
+                        getscopeobject 1
+                        getlocal 4
+                        dup
+                        iffalse ofs0071
+                        pop
+                        getlocal2
+                        convert_b
+               ofs0071:
+                        iftrue ofs010d
+                        findpropstrict QName(PackageNamespace("Colony.Objects"),"Link_Window")
+                        constructprop QName(PackageNamespace("Colony.Objects"),"Link_Window"), 0
+                        coerce QName(PackageNamespace("Colony.Objects"),"Link_Window")
+                        setslot 2
+                        getlocal 4
+                        iftrue ofs00e5
+                        getscopeobject 1
+                        getlocal 5
+                        dup
+                        jump ofs0097
+                        urshift
+                        pushnull
+                        setlocal2
+                        astypelate
+                        kill 4
+                        negate_i
+               ofs0097:
+                        iftrue ofs009e
+                        pop
+                        getlocal0
+                        convert_b
+               ofs009e:
+                        iffalse ofs010d
+                        getslot 2
+                        getlocal 5
+                        iffalse ofs00f7
+                        getproperty QName(PackageNamespace(""),"link")
+                        getlex QName(PrivateNamespace("*","53"),"shortref")
+                        setproperty QName(PackageNamespace(""),"text")
+                        getlocal 5
+                        iffalse ofs011d
+                        getscopeobject 1
+                        getlocal 5
+                        dup
+                        iftrue ofs00c5
+                        pop
+                        getlocal2
+                        convert_b
+               ofs00c5:
+                        iffalse ofs010d
+                        getslot 2
+                        getlocal 5
+                        iffalse ofs00f7
+                        getproperty QName(PackageNamespace(""),"copy_link")
+                        getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                        getproperty QName(PackageNamespace(""),"CLICK")
+                        newfunction 154
+                        pushfalse
+                        pushbyte 0
+                        pushfalse
+                        callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+               ofs00e5:
+                        getscopeobject 1
+                        getlocal 5
+                        dup
+                        iftrue ofs00f1
+                        pop
+                        getlocal1
+                        convert_b
+               ofs00f1:
+                        iffalse ofs010d
+                        getslot 2
+               ofs00f7:
+                        getproperty QName(PackageNamespace(""),"close")
+                        getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                        getproperty QName(PackageNamespace(""),"CLICK")
+                        newfunction 155
+                        pushfalse
+                        pushbyte 0
+                        pushfalse
+                        callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                        getscopeobject 1
+               ofs010d:
+                        getslot 1
+                        getproperty QName(PackageNamespace(""),"target")
+                        getproperty Multiname("stage",[PrivateNamespace("*","53"),PackageNamespace(""),PackageInternalNs("ColonyCommon"),PrivateNamespace("*","78"),PackageNamespace("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:SponsorLink"),StaticProtectedNs("ColonyCommon:SponsorLink")])
+                        getscopeobject 1
+                        getslot 2
+                        callpropvoid Multiname("addChild",[PrivateNamespace("*","53"),PackageNamespace(""),PackageInternalNs("ColonyCommon"),PrivateNamespace("*","78"),PackageNamespace("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:SponsorLink"),StaticProtectedNs("ColonyCommon:SponsorLink")]), 1
+               ofs011d:
+                        getlex QName(PackageNamespace("FGKit.Tracker"),"Tracker")
+                        pushstring "BlockedLinksDetected"
+                        pushtrue
+                        callpropvoid QName(PackageNamespace(""),"Counter"), 2
+                        returnvoid
+                        popscope
+                        kill 3
+                        jump ofs0130
+               ofs0130:
+                        declocal 4
+                        pop
+                        convert_i
+                        newactivation
+                        kill 2
+                        kill 2
+               ofs0139:
+                        getlex QName(PackageNamespace("FGKit.Tracker"),"Tracker")
+                        pushstring "Link_"
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","53"),"m_name")
+                        add
+                        pushtrue
+                        callpropvoid QName(PackageNamespace(""),"Counter"), 2
+               ofs0149:
+                        returnvoid
+                     end ; code
+                     try from ofs003a to ofs0054 target ofs0058 type QName(PackageNamespace(""),"SecurityError") name QName(PackageNamespace(""),"err") end
+                  end ; body
+               end ; method

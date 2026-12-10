@@ -58,13 +58,23 @@ if p.returncode != 0:
 print('ui strings ok')
 
 # 5. research panel labels (lvl / XP)
-step5 = os.path.join(work, 'game_cn.swf')
+step5 = os.path.join(work, 'game_cn_labels.swf')
 p = subprocess.run([sys.executable, os.path.join(BASE, 'src', 'patch_research.py'),
-                    'build/game_cn_ui.swf', 'build/game_cn.swf'],
+                    'build/game_cn_ui.swf', 'build/game_cn_labels.swf'],
                    cwd=BASE, capture_output=True, text=True, encoding='utf-8', errors='replace')
 if p.returncode != 0:
     print(p.stdout[-3000:]); print(p.stderr[-3000:])
     raise SystemExit('research patch failed')
 print('research labels ok')
 
-print('built', step5, os.path.getsize(step5))
+# 6. in-game "More Games" button -> HTML codex bridge
+step6 = os.path.join(work, 'game_cn.swf')
+p = subprocess.run([sys.executable, os.path.join(BASE, 'src', 'patch_sponsor.py'),
+                    'build/game_cn_labels.swf', 'build/game_cn.swf'],
+                   cwd=BASE, capture_output=True, text=True, encoding='utf-8', errors='replace')
+if p.returncode != 0:
+    print(p.stdout[-3000:]); print(p.stderr[-3000:])
+    raise SystemExit('sponsor link patch failed')
+print('codex button ok')
+
+print('built', step6, os.path.getsize(step6))

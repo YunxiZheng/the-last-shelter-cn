@@ -214,13 +214,18 @@
   var gamePausedByCodex = false;
 
   function pauseGame() {
-    try {
-      var api = player && player.ruffle && player.ruffle();
-      if (api && typeof api.suspend === 'function') {
-        api.suspend();
-        gamePausedByCodex = true;
-      }
-    } catch (e) { /* ignore */ }
+    // Defer: when opened from inside the SWF (ExternalInterface), Ruffle resumes
+    // playback after the click event finishes, so suspend on the next tick.
+    setTimeout(function () {
+      if (codex.hidden) return;
+      try {
+        var api = player && player.ruffle && player.ruffle();
+        if (api && typeof api.suspend === 'function') {
+          api.suspend();
+          gamePausedByCodex = true;
+        }
+      } catch (e) { /* ignore */ }
+    }, 80);
   }
 
   function resumeGame() {
@@ -248,7 +253,8 @@
   }
 
   /* ---------- events ---------- */
-  document.getElementById('btn-codex').addEventListener('click', function () { openCodex('turrets'); });
+  var codexBtn = document.getElementById('btn-codex');
+  if (codexBtn) codexBtn.addEventListener('click', function () { openCodex('turrets'); });
   document.getElementById('btn-about').addEventListener('click', function () { openCodex('about'); });
   document.getElementById('btn-full').addEventListener('click', function () {
     if (!document.fullscreenElement) {
@@ -277,6 +283,9 @@
       e.preventDefault();
     }
   });
+
+  /* ---------- bridge for the in-game codex button ---------- */
+  window.openCodex = function () { openCodex('turrets'); };
 
   /* ---------- init ---------- */
   buildCodex();

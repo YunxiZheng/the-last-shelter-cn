@@ -6,6 +6,8 @@ src/original.swf
 # 反编译 / P-code / 校验中间产物
 decomp_scripts/
 decomp_assets/
+inspect_*/
+texts_zh/
 verify_*/
 v_*/
 pcode_*/
