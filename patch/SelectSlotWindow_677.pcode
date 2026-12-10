@@ -1,0 +1,475 @@
+            trait method QName(PrivateNamespace("*","37"),"RenderSlot")
+               dispid 0
+               method
+                  name null
+                  param QName(PackageNamespace(""),"int")
+                  returns QName(PackageNamespace(""),"void")
+                  
+                  body
+                     maxstack 6
+                     localcount 7
+                     initscopedepth 5
+                     maxscopedepth 6
+                     
+                     code
+                        pushfalse
+                        pushtrue
+                        swap
+                        jump ofs000d
+                        typeof
+                        setlocal2
+                        coerce_a
+                        strictequals
+                        setlocal2
+                        lessequals
+               ofs000d:
+                        setlocal 5
+                        setlocal 6
+                        getlocal0
+                        pushscope
+                        getlocal1
+                        getlocal 6
+                        iffalse ofs001e
+                        pushbyte 1
+                        add
+                        convert_i
+               ofs001e:
+                        setlocal2
+                        getlocal 6
+                        dup
+                        iftrue ofs0029
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0029:
+                        iffalse ofs003b
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "delete_game_0"
+                        getlocal2
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+               ofs003b:
+                        getlex QName(PackageNamespace("ColonyCommon"),"ProgressManager")
+                        callproperty QName(PackageNamespace(""),"Instance"), 0
+                        getlocal1
+                        callproperty QName(PackageNamespace(""),"ProgressAtSlot"), 1
+                        coerce QName(PackageNamespace("ColonyCommon"),"ProgressData")
+                        setlocal3
+                        getlocal3
+                        pushnull
+                        equals
+                        getlocal 5
+                        dup
+                        iffalse ofs0055
+                        pop
+                        getlocal0
+                        convert_b
+               ofs0055:
+                        iftrue ofs005a
+                        not
+               ofs005a:
+                        setlocal 4
+                        getlocal 5
+                        iftrue ofs02e2
+                        getlocal3
+                        pushnull
+                        ifne ofs0160
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        getlocal 6
+                        iffalse ofs02bf
+                        pushstring "new_game_0"
+                        getlocal 5
+                        dup
+                        iffalse ofs007e
+                        pop
+                        getlocal3
+                        convert_b
+               ofs007e:
+                        iftrue ofs0166
+                        getlocal2
+                        getlocal 6
+                        iffalse ofs0167
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "continue_0"
+                        getlocal 6
+                        dup
+                        iftrue ofs00a0
+                        pop
+                        getlocal1
+                        convert_b
+               ofs00a0:
+                        iffalse ofs01ab
+                        getlocal2
+                        getlocal 6
+                        dup
+                        iftrue ofs00af
+                        pop
+                        getlocal1
+                        convert_b
+               ofs00af:
+                        iffalse ofs01ac
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "btn_delete_0"
+                        getlocal 6
+                        iffalse ofs018f
+                        getlocal2
+                        getlocal 5
+                        iftrue ofs0190
+                        add
+                        getlocal 5
+                        iftrue ofs026b
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal 6
+                        iffalse ofs02a1
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "area_0"
+                        getlocal 6
+                        dup
+                        iftrue ofs00f0
+                        pop
+                        getlocal1
+                        convert_b
+               ofs00f0:
+                        iffalse ofs01c7
+                        getlocal2
+                        getlocal 5
+                        dup
+                        iffalse ofs00ff
+                        pop
+                        getlocal0
+                        convert_b
+               ofs00ff:
+                        iftrue ofs02a8
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal 5
+                        dup
+                        iffalse ofs0114
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0114:
+                        iftrue ofs0311
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "medal_0"
+                        getlocal 5
+                        dup
+                        iffalse ofs0128
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0128:
+                        iftrue ofs02c2
+                        getlocal2
+                        getlocal 6
+                        iffalse ofs029a
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "big_medal_0"
+                        getlocal 5
+                        dup
+                        iffalse ofs014a
+                        pop
+                        getlocal2
+                        convert_b
+               ofs014a:
+                        iftrue ofs02e8
+                        getlocal2
+                        getlocal 5
+                        iftrue ofs0236
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        jump ofs0311
+               ofs0160:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "new_game_0"
+               ofs0166:
+                        getlocal2
+               ofs0167:
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        getlocal 5
+                        dup
+                        iffalse ofs0188
+                        pop
+                        jump ofs0186
+                        inclocal 4
+                        declocal_i 5
+                        convert_u
+                        inclocal 3
+                        convert_u
+                        increment_i
+               ofs0186:
+                        getlocal3
+                        convert_b
+               ofs0188:
+                        iftrue ofs027a
+                        pushstring "btn_delete_0"
+               ofs018f:
+                        getlocal2
+               ofs0190:
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal 5
+                        dup
+                        iffalse ofs01a1
+                        pop
+                        getlocal0
+                        convert_b
+               ofs01a1:
+                        iftrue ofs020d
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "continue_0"
+               ofs01ab:
+                        getlocal2
+               ofs01ac:
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "area_0"
+                        getlocal 5
+                        dup
+                        iffalse ofs01c3
+                        pop
+                        getlocal3
+                        convert_b
+               ofs01c3:
+                        iftrue ofs025b
+               ofs01c7:
+                        getlocal2
+                        getlocal 6
+                        dup
+                        iftrue ofs01d2
+                        pop
+                        getlocal3
+                        convert_b
+               ofs01d2:
+                        iffalse ofs02a8
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"mouseEnabled")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "medal_0"
+                        getlocal 5
+                        iftrue ofs028b
+                        getlocal2
+                        getlocal 6
+                        dup
+                        iftrue ofs01f8
+                        pop
+                        getlocal3
+                        convert_b
+               ofs01f8:
+                        iffalse ofs029a
+                        add
+                        getlocal 6
+                        iffalse ofs029b
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"mouseEnabled")
+               ofs020d:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        getlocal 6
+                        dup
+                        iftrue ofs021a
+                        pop
+                        getlocal0
+                        convert_b
+               ofs021a:
+                        iffalse ofs027a
+                        pushstring "big_medal_0"
+                        getlocal 5
+                        iftrue ofs02e8
+                        getlocal2
+                        getlocal 5
+                        dup
+                        iffalse ofs0232
+                        pop
+                        getlocal0
+                        convert_b
+               ofs0232:
+                        iftrue ofs02e9
+               ofs0236:
+                        add
+                        getlocal 6
+                        iffalse ofs02a9
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"mouseEnabled")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "area_0"
+                        getlocal 6
+                        dup
+                        iftrue ofs0257
+                        pop
+                        getlocal0
+                        convert_b
+               ofs0257:
+                        iffalse ofs02a7
+               ofs025b:
+                        getlocal2
+                        getlocal 5
+                        dup
+                        iffalse ofs0266
+                        pop
+                        getlocal0
+                        convert_b
+               ofs0266:
+                        iftrue ofs02a8
+                        add
+               ofs026b:
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        getlocal 6
+                        iffalse ofs02a4
+               ofs027a:
+                        pushstring "medal_0"
+                        getlocal 6
+                        dup
+                        iftrue ofs0287
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0287:
+                        iffalse ofs02c2
+               ofs028b:
+                        getlocal2
+                        getlocal 5
+                        dup
+                        iffalse ofs0296
+                        pop
+                        getlocal3
+                        convert_b
+               ofs0296:
+                        iftrue ofs02c3
+               ofs029a:
+                        add
+               ofs029b:
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+               ofs02a1:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+               ofs02a4:
+                        pushstring "area_0"
+               ofs02a7:
+                        getlocal2
+               ofs02a8:
+                        add
+               ofs02a9:
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        pushstring "等级 "
+                        getlocal3
+                        getproperty QName(PackageNamespace(""),"currentLevel")
+                        pushbyte 1
+                        add
+                        add
+                        setproperty QName(PackageNamespace(""),"text")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+               ofs02bf:
+                        pushstring "medal_0"
+               ofs02c2:
+                        getlocal2
+               ofs02c3:
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        getlocal3
+                        callproperty QName(PackageNamespace(""),"GetTotalStars"), 0
+                        pushstring " / "
+                        add
+                        getlex QName(PackageNamespace("ColonyCommon"),"Levels")
+                        callproperty QName(PackageNamespace(""),"Get"), 0
+                        getproperty QName(PackageNamespace(""),"length")
+                        pushbyte 3
+                        multiply
+                        add
+                        setproperty QName(PackageNamespace(""),"text")
+               ofs02e2:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","37"),"m_gui")
+                        pushstring "big_medal_0"
+               ofs02e8:
+                        getlocal2
+               ofs02e9:
+                        add
+                        callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                        getlex QName(PackageNamespace("flash.text"),"TextField")
+                        astypelate
+                        jump ofs02fc
+                        setlocal3
+                        modulo
+                        urshift
+                        declocal 5
+                        greaterthan
+                        kill 3
+               ofs02fc:
+                        getlocal3
+                        callproperty QName(PackageNamespace(""),"GetTotalUlimateStars"), 0
+                        pushstring " / "
+                        add
+                        getlex QName(PackageNamespace("ColonyCommon"),"Levels")
+                        callproperty QName(PackageNamespace(""),"Get"), 0
+                        getproperty QName(PackageNamespace(""),"length")
+                        add
+                        setproperty QName(PackageNamespace(""),"text")
+               ofs0311:
+                        returnvoid
+                     end ; code
+                  end ; body
+               end ; method

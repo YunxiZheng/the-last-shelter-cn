@@ -1,0 +1,145 @@
+                        trait method QName(PrivateNamespace("*","12"),"UpdateTimers")
+                           dispid 0
+                           method
+                              name null
+                              returns QName(PackageNamespace(""),"void")
+                              
+                              body
+                                 maxstack 5
+                                 localcount 6
+                                 initscopedepth 4
+                                 maxscopedepth 5
+                                 
+                                 code
+                                    pushfalse
+                                    pushtrue
+                                    swap
+                                    jump ofs0011
+                                    inclocal 4
+                                    declocal_i 4
+                                    declocal_i 3
+                                    multiply_i
+                                    checkfilter
+                                    declocal_i 3
+                           ofs0011:
+                                    setlocal 4
+                                    setlocal 5
+                                    getlocal0
+                                    pushscope
+                                    pushbyte 0
+                                    setlocal1
+                                    pushnull
+                                    coerce QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                    setlocal2
+                                    pushnan
+                                    setlocal3
+                                    getlocal 4
+                                    dup
+                                    iffalse ofs002b
+                                    pop
+                                    getlocal3
+                                    convert_b
+                           ofs002b:
+                                    iftrue ofs003e
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                    pushnull
+                                    ifeq ofs00ef
+                                    getlocal 4
+                                    iftrue ofs0041
+                           ofs003e:
+                                    pushbyte 0
+                                    setlocal1
+                           ofs0041:
+                                    jump ofs00e3
+                           ofs0045:
+                                    label
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_container")
+                                    getlocal1
+                                    callproperty QName(PackageNamespace(""),"getChildAt"), 1
+                                    getlex QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                    astypelate
+                                    coerce QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                    setlocal2
+                                    getlocal 4
+                                    iftrue ofs00e1
+                                    getlocal2
+                                    getproperty QName(PackageNamespace(""),"transform")
+                                    jump ofs006c
+                                    pushwith
+                                    pushfalse
+                                    inclocal 2
+                                    rshift
+                                    negate_i
+                                    convert_u
+                           ofs006c:
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_colorTransform")
+                                    setproperty QName(PackageNamespace(""),"colorTransform")
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_gameLogic")
+                                    callproperty QName(PackageNamespace(""),"GetSpawner"), 0
+                                    callproperty QName(PackageNamespace(""),"IsPaused"), 0
+                                    iffalse ofs009e
+                                    getlocal 5
+                                    dup
+                                    iftrue ofs008d
+                                    pop
+                                    getlocal2
+                                    convert_b
+                           ofs008d:
+                                    iffalse ofs00e1
+                                    getlocal2
+                                    getproperty QName(PackageNamespace(""),"time")
+                                    pushstring "开始！"
+                                    setproperty QName(PackageNamespace(""),"text")
+                                    jump ofs00e1
+                           ofs009e:
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                    getproperty Multiname("startTime",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_gameLogic")
+                                    callproperty QName(PackageNamespace(""),"GetSpawner"), 0
+                                    callproperty QName(PackageNamespace(""),"GetTime"), 0
+                                    subtract
+                                    getlocal 4
+                                    dup
+                                    iffalse ofs00bc
+                                    pop
+                                    getlocal3
+                                    convert_b
+                           ofs00bc:
+                                    iftrue ofs00c1
+                                    convert_d
+                           ofs00c1:
+                                    setlocal3
+                                    getlocal2
+                                    getproperty QName(PackageNamespace(""),"time")
+                                    getlex QName(PackageNamespace(""),"Math")
+                                    getlocal3
+                                    jump ofs00d7
+                                    pushtrue
+                                    pushnull
+                                    declocal_i 2
+                                    declocal_i 4
+                                    kill 3
+                                    declocal_i 4
+                           ofs00d7:
+                                    callproperty QName(PackageNamespace(""),"ceil"), 1
+                                    callproperty QName(Namespace("http://adobe.com/AS3/2006/builtin"),"toString"), 0
+                                    setproperty QName(PackageNamespace(""),"text")
+                           ofs00e1:
+                                    inclocal_i 1
+                           ofs00e3:
+                                    getlocal1
+                                    getlocal0
+                                    getproperty QName(PrivateNamespace("*","12"),"m_container")
+                                    getproperty QName(PackageNamespace(""),"numChildren")
+                                    iflt ofs0045
+                           ofs00ef:
+                                    returnvoid
+                                 end ; code
+                              end ; body
+                           end ; method

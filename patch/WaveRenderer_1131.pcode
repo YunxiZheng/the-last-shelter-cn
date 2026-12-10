@@ -1,0 +1,464 @@
+                                             trait method QName(PrivateNamespace("*","12"),"DisplayWave")
+                                                dispid 0
+                                                method
+                                                   name null
+                                                   param QName(PackageNamespace(""),"Object")
+                                                   returns QName(PackageNamespace(""),"void")
+                                                   
+                                                   body
+                                                      maxstack 8
+                                                      localcount 19
+                                                      initscopedepth 4
+                                                      maxscopedepth 5
+                                                      
+                                                      code
+                                                         pushfalse
+                                                         pushtrue
+                                                         swap
+                                                         jump ofs0012
+                                                         declocal_i 10
+                                                         increment_i
+                                                         inclocal_i 14
+                                                         setlocal 16
+                                                         setlocal 12
+                                                         declocal_i 15
+                                                ofs0012:
+                                                         setlocal 17
+                                                         setlocal 18
+                                                         getlocal0
+                                                         pushscope
+                                                         pushnan
+                                                         setlocal2
+                                                         pushnan
+                                                         setlocal3
+                                                         pushnull
+                                                         coerce_s
+                                                         setlocal 4
+                                                         pushnull
+                                                         coerce_s
+                                                         setlocal 5
+                                                         pushnull
+                                                         coerce QName(PackageNamespace(""),"Object")
+                                                         setlocal 6
+                                                         pushnull
+                                                         coerce QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                                         setlocal 7
+                                                         pushnan
+                                                         setlocal 8
+                                                         pushnan
+                                                         setlocal 9
+                                                         pushnan
+                                                         setlocal 10
+                                                         pushbyte 0
+                                                         setlocal 11
+                                                         pushnull
+                                                         coerce_s
+                                                         setlocal 12
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs004a
+                                                         pop
+                                                         getlocal0
+                                                         convert_b
+                                                ofs004a:
+                                                         iffalse ofs0071
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                                         getlocal1
+                                                         ifne ofs006c
+                                                         getlocal 18
+                                                         iffalse ofs0071
+                                                         returnvoid
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs0065
+                                                ofs0065:
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                         iffalse ofs006c
+                                                ofs006c:
+                                                         getlocal0
+                                                         getlocal1
+                                                         initproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                                ofs0071:
+                                                         jump ofs008e
+                                                ofs0075:
+                                                         label
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_container")
+                                                         pushbyte 0
+                                                         callpropvoid QName(PackageNamespace(""),"removeChildAt"), 1
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs008a
+                                                         pop
+                                                         getlocal1
+                                                         convert_b
+                                                ofs008a:
+                                                         iffalse ofs00b8
+                                                ofs008e:
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_container")
+                                                         getproperty QName(PackageNamespace(""),"numChildren")
+                                                         pushbyte 0
+                                                         ifgt ofs0075
+                                                         getlocal 17
+                                                         iftrue ofs00b8
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                                         pushnull
+                                                         ifeq ofs0348
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs00b4
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                ofs00b4:
+                                                         iffalse ofs0116
+                                                ofs00b8:
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_gameLogic")
+                                                         getlocal 18
+                                                         iffalse ofs00f8
+                                                         callproperty QName(PackageNamespace(""),"GetSpawner"), 0
+                                                         getlocal 18
+                                                         iffalse ofs00fc
+                                                         callproperty QName(PackageNamespace(""),"GetMaxPower"), 0
+                                                         getlocal 17
+                                                         iftrue ofs010e
+                                                         convert_d
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs00e1
+                                                         pop
+                                                         getlocal0
+                                                         convert_b
+                                                ofs00e1:
+                                                         iffalse ofs010f
+                                                         setlocal2
+                                                         getlocal 17
+                                                         dup
+                                                         iffalse ofs00f0
+                                                         pop
+                                                         getlocal1
+                                                         convert_b
+                                                ofs00f0:
+                                                         iftrue ofs0348
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_gameLogic")
+                                                ofs00f8:
+                                                         callproperty QName(PackageNamespace(""),"GetSpawner"), 0
+                                                ofs00fc:
+                                                         callproperty QName(PackageNamespace(""),"GetMinPower"), 0
+                                                         getlocal 17
+                                                         dup
+                                                         iffalse ofs010a
+                                                         pop
+                                                         getlocal2
+                                                         convert_b
+                                                ofs010a:
+                                                         iftrue ofs010f
+                                                ofs010e:
+                                                         convert_d
+                                                ofs010f:
+                                                         setlocal3
+                                                         getlocal 18
+                                                         iffalse ofs0348
+                                                ofs0116:
+                                                         pushbyte 0
+                                                         setlocal 13
+                                                         getlocal 18
+                                                         iffalse ofs0346
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                                         getproperty Multiname("powers",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         coerce_a
+                                                         setlocal 14
+                                                         getlocal 18
+                                                         iffalse ofs014f
+                                                         jump ofs033d
+                                                ofs0134:
+                                                         label
+                                                         getlocal 14
+                                                         getlocal 13
+                                                         nextname
+                                                         coerce_s
+                                                         setlocal 4
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs0147
+                                                         pop
+                                                         getlocal2
+                                                         convert_b
+                                                ofs0147:
+                                                         iffalse ofs014f
+                                                         pushstring ""
+                                                         setlocal 5
+                                                ofs014f:
+                                                         getlocal0
+                                                         getlocal 4
+                                                         callproperty QName(PrivateNamespace("*","12"),"GetSpawnPosAndDir"), 1
+                                                         coerce QName(PackageNamespace(""),"Object")
+                                                         setlocal 6
+                                                         findpropstrict QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                                         constructprop QName(PackageNamespace("Colony.Objects"),"Button_Wave"), 0
+                                                         coerce QName(PackageNamespace("Colony.Objects"),"Button_Wave")
+                                                         setlocal 7
+                                                         getlocal 18
+                                                         iffalse ofs01ae
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_displayedWave")
+                                                         getproperty Multiname("powers",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         getlocal 4
+                                                         getproperty MultinameL([PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         convert_d
+                                                         getlocal 18
+                                                         iffalse ofs01c7
+                                                         setlocal 8
+                                                         getlex QName(PackageNamespace(""),"Math")
+                                                         pushbyte 0
+                                                         getlocal 8
+                                                         getlocal3
+                                                         subtract
+                                                         getlocal2
+                                                         getlocal3
+                                                         subtract
+                                                         divide
+                                                         jump ofs019b
+                                                         setlocal 17
+                                                         swap
+                                                         divide
+                                                         getlocal 14
+                                                         getlocal 7
+                                                         kill 11
+                                                ofs019b:
+                                                         callproperty QName(PackageNamespace(""),"max"), 2
+                                                         convert_d
+                                                         getlocal 18
+                                                         iffalse ofs01fa
+                                                         setlocal 9
+                                                         getlocal 18
+                                                         iffalse ofs01d7
+                                                ofs01ae:
+                                                         getlex QName(PackageNamespace(""),"Math")
+                                                         getlocal 9
+                                                         pushdouble 0.5
+                                                         callproperty QName(PackageNamespace(""),"pow"), 2
+                                                         convert_d
+                                                         getlocal 17
+                                                         dup
+                                                         iffalse ofs01c3
+                                                         pop
+                                                         getlocal2
+                                                         convert_b
+                                                ofs01c3:
+                                                         iftrue ofs01fa
+                                                ofs01c7:
+                                                         setlocal 10
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs01d3
+                                                         pop
+                                                         getlocal0
+                                                         convert_b
+                                                ofs01d3:
+                                                         iffalse ofs033d
+                                                ofs01d7:
+                                                         getlex QName(PackageNamespace("FGKit"),"Utils")
+                                                         getlocal 10
+                                                         getlocal 18
+                                                         iffalse ofs01f2
+                                                         pushbyte 100
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs01ed
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                ofs01ed:
+                                                         iffalse ofs01f4
+                                                         multiply
+                                                ofs01f2:
+                                                         pushbyte 1
+                                                ofs01f4:
+                                                         pushbyte 100
+                                                         callproperty QName(PackageNamespace(""),"Clamp"), 3
+                                                ofs01fa:
+                                                         convert_i
+                                                         getlocal 17
+                                                         iftrue ofs025c
+                                                         setlocal 11
+                                                         getlocal 18
+                                                         iffalse ofs02c6
+                                                         getlocal 7
+                                                         getproperty QName(PackageNamespace(""),"power")
+                                                         getlocal 11
+                                                         callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs021e
+                                                         pop
+                                                         getlocal1
+                                                         convert_b
+                                                ofs021e:
+                                                         iffalse ofs02ac
+                                                         getlocal 7
+                                                         getproperty QName(PackageNamespace(""),"now")
+                                                         pushfalse
+                                                         setproperty QName(PackageNamespace(""),"visible")
+                                                         getlocal 7
+                                                         getproperty QName(PackageNamespace(""),"time")
+                                                         pushstring "—"
+                                                         setproperty QName(PackageNamespace(""),"text")
+                                                         getlocal 17
+                                                         dup
+                                                         iffalse ofs023e
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                ofs023e:
+                                                         iftrue ofs02c6
+                                                         getlocal 7
+                                                         getlocal 6
+                                                         getproperty Multiname("point",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         getproperty Multiname("x",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         setproperty QName(PackageNamespace(""),"x")
+                                                         getlocal 7
+                                                         getlocal 6
+                                                         getproperty Multiname("point",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         getproperty Multiname("y",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         setproperty QName(PackageNamespace(""),"y")
+                                                         pushbyte 0
+                                                ofs025c:
+                                                         setlocal 15
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs0268
+                                                         pop
+                                                         getlocal2
+                                                         convert_b
+                                                ofs0268:
+                                                         iffalse ofs02aa
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"directions")
+                                                         coerce_a
+                                                         setlocal 16
+                                                         getlocal 17
+                                                         iftrue ofs02a1
+                                                         jump ofs02a1
+                                                ofs027d:
+                                                         label
+                                                         getlocal 16
+                                                         getlocal 15
+                                                         nextvalue
+                                                         coerce_s
+                                                         setlocal 12
+                                                         getlocal 17
+                                                         iftrue ofs02a1
+                                                         getlocal 7
+                                                         pushstring "arrow_"
+                                                         getlocal 12
+                                                         add
+                                                         callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                                         getlocal 12
+                                                         getlocal 6
+                                                         getproperty Multiname("direction",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         equals
+                                                         setproperty QName(PackageNamespace(""),"visible")
+                                                ofs02a1:
+                                                         hasnext2 16, 15
+                                                         iftrue ofs027d
+                                                         kill 16
+                                                ofs02aa:
+                                                         kill 15
+                                                ofs02ac:
+                                                         getlocal 7
+                                                         pushfalse
+                                                         setproperty QName(PackageNamespace(""),"mouseChildren")
+                                                         getlocal 7
+                                                         pushtrue
+                                                         setproperty QName(PackageNamespace(""),"buttonMode")
+                                                         getlocal 17
+                                                         dup
+                                                         iffalse ofs02c2
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                ofs02c2:
+                                                         iftrue ofs02e9
+                                                ofs02c6:
+                                                         getlocal 7
+                                                         getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                                                         getproperty QName(PackageNamespace(""),"CLICK")
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"OnButtonClick")
+                                                         pushfalse
+                                                         pushbyte 0
+                                                         pushtrue
+                                                         callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                                                         getlocal 7
+                                                         getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                                                         getproperty QName(PackageNamespace(""),"MOUSE_OVER")
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"OnButtonHover")
+                                                         pushfalse
+                                                         pushbyte 0
+                                                         pushtrue
+                                                         callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                                                ofs02e9:
+                                                         getlocal 7
+                                                         getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                                                         getproperty QName(PackageNamespace(""),"MOUSE_OUT")
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"OnButtonOut")
+                                                         pushfalse
+                                                         pushbyte 0
+                                                         pushtrue
+                                                         callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                                                         getlocal 18
+                                                         dup
+                                                         iftrue ofs0305
+                                                         pop
+                                                         getlocal3
+                                                         convert_b
+                                                ofs0305:
+                                                         iffalse ofs033d
+                                                         getlocal0
+                                                         getproperty QName(PrivateNamespace("*","12"),"m_container")
+                                                         getlocal 7
+                                                         callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                                                         findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                                                         findpropstrict QName(PackageNamespace("ColonyCommon.GUI"),"WaveInformer")
+                                                         getlocal1
+                                                         getproperty Multiname("objects",[PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         getlocal 4
+                                                         getproperty MultinameL([PrivateNamespace("*","12"),PackageNamespace("ColonyCommon"),PackageNamespace(""),PrivateNamespace("*","92"),PackageInternalNs("ColonyCommon"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon:WaveRenderer"),StaticProtectedNs("ColonyCommon:WaveRenderer")])
+                                                         constructprop QName(PackageNamespace("ColonyCommon.GUI"),"WaveInformer"), 1
+                                                         getlocal 7
+                                                         findpropstrict QName(PackageNamespace("flash.geom"),"Point")
+                                                         jump ofs0333
+                                                         negate
+                                                         declocal_i 9
+                                                         subtract_i
+                                                         getlocal0
+                                                         decrement
+                                                         pushnan
+                                                ofs0333:
+                                                         pushbyte 12
+                                                         dup
+                                                         constructprop QName(PackageNamespace("flash.geom"),"Point"), 2
+                                                         constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 3
+                                                         pop
+                                                ofs033d:
+                                                         hasnext2 14, 13
+                                                         iftrue ofs0134
+                                                         kill 14
+                                                ofs0346:
+                                                         kill 13
+                                                ofs0348:
+                                                         returnvoid
+                                                      end ; code
+                                                   end ; body
+                                                end ; method

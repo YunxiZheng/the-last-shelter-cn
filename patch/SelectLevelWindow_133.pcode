@@ -1,0 +1,192 @@
+            trait method QName(PackageNamespace(""),"OnMainTimer")
+               dispid 0
+               method
+                  name null
+                  param QName(PackageNamespace(""),"Number")
+                  returns QName(PackageNamespace(""),"void")
+                  
+                  body
+                     maxstack 6
+                     localcount 6
+                     initscopedepth 5
+                     maxscopedepth 6
+                     
+                     code
+                        pushfalse
+                        pushtrue
+                        swap
+                        jump ofs0011
+                        convert_d
+                        declocal_i 3
+                        declocal_i 4
+                        pushtrue
+                        declocal 2
+                        setlocal 4
+               ofs0011:
+                        setlocal 4
+                        setlocal 5
+                        getlocal0
+                        pushscope
+                        pushnan
+                        setlocal3
+                        getlocal0
+                        callproperty QName(PackageNamespace(""),"IsAnyResearchAvailable"), 0
+                        getlocal 5
+                        dup
+                        iftrue ofs0028
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0028:
+                        iffalse ofs0047
+                        convert_b
+                        getlocal 4
+                        iftrue ofs003e
+                        dup
+                        iffalse ofs0047
+                        getlocal 5
+                        iffalse ofs0047
+               ofs003e:
+                        pop
+                        findpropstrict QName(PackageNamespace(""),"HasChildren")
+                        callproperty QName(PackageNamespace(""),"HasChildren"), 0
+                        not
+               ofs0047:
+                        iffalse ofs00dc
+                        getlocal0
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_glowTimer")
+                        getlocal 4
+                        dup
+                        iffalse ofs005a
+                        pop
+                        getlocal2
+                        convert_b
+               ofs005a:
+                        iftrue ofs0071
+                        getlocal1
+                        getlocal 4
+                        dup
+                        iffalse ofs0069
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0069:
+                        iftrue ofs0070
+                        pushbyte 7
+                        multiply
+               ofs0070:
+                        add
+               ofs0071:
+                        initproperty QName(PrivateNamespace("*","25"),"m_glowTimer")
+                        getlocal 4
+                        dup
+                        iffalse ofs007e
+                        pop
+                        getlocal1
+                        convert_b
+               ofs007e:
+                        iftrue ofs00e5
+                        getlex QName(PackageNamespace(""),"Math")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_glowTimer")
+                        callproperty QName(PackageNamespace(""),"sin"), 1
+                        pushdouble 0.5
+                        jump ofs009b
+                        kill 3
+                        convert_d
+                        getlocal0
+                        kill 2
+                        pop
+                        getlocal 4
+               ofs009b:
+                        multiply
+                        getlocal 5
+                        iffalse ofs00b4
+                        pushdouble 0.5
+                        add
+                        getlocal 4
+                        dup
+                        iffalse ofs00af
+                        pop
+                        getlocal3
+                        convert_b
+               ofs00af:
+                        iftrue ofs00b4
+                        convert_d
+               ofs00b4:
+                        setlocal3
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchColorTransform")
+                        pushbyte 1
+                        getlocal3
+                        pushbyte 2
+                        multiply
+                        add
+                        setproperty QName(PackageNamespace(""),"redMultiplier")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchColorTransform")
+                        pushbyte 1
+                        getlocal3
+                        pushbyte 1
+                        multiply
+                        add
+                        setproperty QName(PackageNamespace(""),"greenMultiplier")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchTooltip")
+                        pushtrue
+                        setproperty QName(PackageNamespace(""),"visible")
+                        jump ofs00fb
+               ofs00dc:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchColorTransform")
+                        pushbyte 1
+                        setproperty QName(PackageNamespace(""),"redMultiplier")
+               ofs00e5:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchColorTransform")
+                        pushbyte 1
+                        setproperty QName(PackageNamespace(""),"greenMultiplier")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchTooltip")
+                        pushfalse
+                        setproperty QName(PackageNamespace(""),"visible")
+                        getlocal 4
+                        iftrue ofs010b
+               ofs00fb:
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_gui")
+                        getproperty QName(PackageNamespace(""),"research")
+                        getproperty QName(PackageNamespace(""),"transform")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_researchColorTransform")
+                        setproperty QName(PackageNamespace(""),"colorTransform")
+               ofs010b:
+                        getlex QName(PackageNamespace("ColonyCommon"),"ProgressManager")
+                        callproperty QName(PackageNamespace(""),"Instance"), 0
+                        callproperty QName(PackageNamespace(""),"Progress"), 0
+                        coerce QName(PackageNamespace("ColonyCommon"),"ProgressData")
+                        setlocal2
+                        getlocal 4
+                        jump ofs0126
+                        getlocal 4
+                        kill 3
+                        getlocal3
+                        inclocal 3
+                        divide
+                        multiply
+               ofs0126:
+                        iftrue ofs013a
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","25"),"m_gui")
+                        getproperty QName(PackageNamespace(""),"xp")
+                        getlocal2
+                        getproperty QName(PackageNamespace(""),"xp")
+                        pushstring " 经验"
+                        add
+                        setproperty QName(PackageNamespace(""),"text")
+               ofs013a:
+                        returnvoid
+                     end ; code
+                  end ; body
+               end ; method

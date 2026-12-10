@@ -1,0 +1,211 @@
+         trait method QName(ProtectedNamespace("ColonyCommon.GUI:WinWindow"),"CreateControls")
+            flag OVERRIDE
+            dispid 0
+            method
+               name null
+               returns QName(PackageNamespace(""),"void")
+               
+               body
+                  maxstack 8
+                  localcount 3
+                  initscopedepth 5
+                  maxscopedepth 6
+                  
+                  code
+                     pushfalse
+                     pushtrue
+                     swap
+                     jump ofs000d
+                     istypelate
+                     decrement_i
+                     increment
+                     coerce_a
+                     greaterthan
+                     negate_i
+            ofs000d:
+                     setlocal1
+                     setlocal2
+                     getlocal0
+                     pushscope
+                     getlocal0
+                     findpropstrict QName(PackageNamespace("Colony.Objects"),"Level_Complete")
+                     constructprop QName(PackageNamespace("Colony.Objects"),"Level_Complete"), 0
+                     initproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getlocal2
+                     dup
+                     iftrue ofs0025
+                     pop
+                     getlocal0
+                     convert_b
+            ofs0025:
+                     iffalse ofs00e4
+                     getlex QName(ProtectedNamespace("FGKit:Widget"),"m_container")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                     getlocal1
+                     iftrue ofs0094
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getlocal1
+                     dup
+                     iffalse ofs0044
+                     pop
+                     getlocal1
+                     convert_b
+            ofs0044:
+                     iftrue ofs0067
+                     getproperty QName(PackageNamespace(""),"bar_01")
+                     pushbyte 1
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                     getlocal2
+                     dup
+                     iftrue ofs005a
+                     pop
+                     getlocal2
+                     convert_b
+            ofs005a:
+                     iffalse ofs00fd
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getlocal1
+                     iftrue ofs0079
+            ofs0067:
+                     getproperty QName(PackageNamespace(""),"bar_02")
+                     pushbyte 1
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getlocal2
+                     iffalse ofs0098
+            ofs0079:
+                     getproperty QName(PackageNamespace(""),"bar_03")
+                     pushbyte 1
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"star_0")
+                     pushbyte 2
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                     getlocal1
+                     iftrue ofs00a1
+            ofs0094:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+            ofs0098:
+                     getproperty QName(PackageNamespace(""),"star_1")
+                     pushbyte 2
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+            ofs00a1:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"star_2")
+                     pushbyte 2
+                     callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                     jump ofs00b8
+                     astypelate
+                     setlocal3
+                     strictequals
+                     bitxor
+                     greaterthan
+                     swap
+            ofs00b8:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"white_line")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"white_line")
+                     getproperty QName(PackageNamespace(""),"x")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"bar_02")
+                     getproperty QName(PackageNamespace(""),"width")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_data")
+                     getproperty Multiname("wfs",[PrivateNamespace("*","35"),PackageNamespace(""),PrivateNamespace("*","138"),PackageNamespace("ColonyCommon.GUI"),PackageInternalNs("ColonyCommon.GUI"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon.GUI:WinWindow"),StaticProtectedNs("ColonyCommon.GUI:WinWindow"),StaticProtectedNs("FGKit:Widget")])
+                     multiply
+                     pushbyte 2
+                     subtract
+                     add
+                     setproperty QName(PackageNamespace(""),"x")
+                     getlocal2
+                     iffalse ofs00fd
+            ofs00e4:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"xp")
+                     pushstring "0"
+                     setproperty QName(PackageNamespace(""),"text")
+                     getlocal2
+                     dup
+                     iftrue ofs00f9
+                     pop
+                     getlocal0
+                     convert_b
+            ofs00f9:
+                     iffalse ofs016d
+            ofs00fd:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getproperty QName(PackageNamespace(""),"additional_text")
+                     pushstring "（损失少于 "
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_data")
+                     getproperty Multiname("lfs",[PrivateNamespace("*","35"),PackageNamespace(""),PrivateNamespace("*","138"),PackageNamespace("ColonyCommon.GUI"),PackageInternalNs("ColonyCommon.GUI"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("ColonyCommon.GUI:WinWindow"),StaticProtectedNs("ColonyCommon.GUI:WinWindow"),StaticProtectedNs("FGKit:Widget")])
+                     add
+                     pushstring " 门炮）"
+                     add
+                     setproperty QName(PackageNamespace(""),"text")
+                     getlocal2
+                     iffalse ofs0125
+                     getlex QName(PackageNamespace("FGKit"),"MainTimer")
+                     callproperty QName(PackageNamespace(""),"Instance"), 0
+                     getlocal0
+                     callpropvoid QName(PackageNamespace(""),"AddHandler"), 1
+            ofs0125:
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     getlocal2
+                     iffalse ofs015b
+                     getproperty QName(PackageNamespace(""),"btn_restart")
+                     getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                     getproperty QName(PackageNamespace(""),"CLICK")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"OnRestartClick")
+                     pushfalse
+                     pushbyte 0
+                     pushtrue
+                     callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                     getlocal2
+                     dup
+                     iftrue ofs0149
+                     pop
+                     getlocal1
+                     convert_b
+            ofs0149:
+                     iffalse ofs016d
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"m_gui")
+                     jump ofs015b
+                     pop
+                     coerce_s
+                     subtract
+                     not
+                     coerce_a
+                     getlocal1
+            ofs015b:
+                     getproperty QName(PackageNamespace(""),"btn_continue")
+                     getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                     getproperty QName(PackageNamespace(""),"CLICK")
+                     getlocal0
+                     getproperty QName(PrivateNamespace("*","35"),"OnContinueClick")
+                     pushfalse
+                     pushbyte 0
+                     pushtrue
+                     callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+            ofs016d:
+                     returnvoid
+                  end ; code
+               end ; body
+            end ; method

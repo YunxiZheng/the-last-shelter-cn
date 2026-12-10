@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最后的避难所 · 汉化改版 — The Last Shelter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<main class="shell">
+  <section class="stage-wrap">
+    <div class="stage" id="stage">
+      <div class="stage-inner">
+        <div id="player-host"></div>
+        <div class="loader" id="loader">
+          <div class="loader-ring"></div>
+          <div class="loader-text">正在启动避难所系统…</div>
+        </div>
+      </div>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </div>
+
+    <div class="underbar">
+      <div class="brand">
+        <span class="brand-cn">最后的避难所</span>
+        <span class="brand-en">THE LAST SHELTER</span>
+        <span class="badge">汉化改版</span>
+      </div>
+      <div class="hints">
+        <span><b>1–4</b> 建造</span>
+        <span><b>空格</b> 下一波</span>
+        <span><b>R</b> 核弹支援</span>
+        <span><b>C</b> 图鉴</span>
+      </div>
+      <div class="actions">
+        <button class="metal-btn codex-btn" id="btn-codex" title="打开战场图鉴 (C)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v17H6.5A2.5 2.5 0 0 0 4 22V5.5Zm16 0A2.5 2.5 0 0 0 17.5 3H13v17h4.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+          <span>图鉴</span>
+        </button>
+        <button class="metal-btn icon-btn" id="btn-full" title="全屏">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3H4Zm11-5h5v5h-2V6h-3V4ZM4 15h2v3h3v2H4v-5Zm14 0h2v5h-5v-2h3v-3Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="page-foot">
+    <span>原版 © 2012 Toffee Games / Not Doppler</span>
+    <span class="dot"></span>
+    <span>本改版：炮台独立索敌 · 全文本汉化 · 战场图鉴</span>
+    <span class="dot"></span>
+    <button class="link-btn" id="btn-about">改版说明</button>
+  </footer>
+</main>
+
+<div class="codex" id="codex" hidden>
+  <div class="codex-backdrop" data-close></div>
+  <section class="codex-panel" role="dialog" aria-modal="true" aria-labelledby="codex-title">
+    <header class="codex-head">
+      <div class="codex-title">
+        <span class="cn" id="codex-title">战场图鉴</span>
+        <span class="en">FIELD CODEX · 殖民地防御档案</span>
+      </div>
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="turrets">防御工事</button>
+        <button class="tab" data-tab="enemies">外星蠕虫</button>
+        <button class="tab" data-tab="about">改版说明</button>
+      </nav>
+      <button class="close-btn" data-close title="关闭 (Esc)">×</button>
+    </header>
+    <div class="codex-body">
+      <div class="tab-pane active" id="pane-turrets">
+        <div class="pane-head">
+          <p>所有炮台已改为独立索敌：只要敌人进入射程，炮台会自行转向开火，不再依赖基地雷达的扫描方向。</p>
+          <div class="legend"><i class="lg-dot"></i> 点击等级查看对应形态与属性</div>
+        </div>
+        <div class="grid turret-grid" id="turret-grid"></div>
+      </div>
+      <div class="tab-pane" id="pane-enemies">
+        <div class="pane-head">
+          <p>记录已观测到的 8 种外星蠕虫。生命与攻击会随关卡推进而提升，下列为各兵种的基础模板数值。</p>
+          <div class="legend"><i class="lg-dot"></i> 威胁度综合生命、速度与攻击评定</div>
+        </div>
+        <div class="grid enemy-grid" id="enemy-grid"></div>
+      </div>
+      <div class="tab-pane" id="pane-about">
+        <div class="about">
+          <h3>本次改版做了什么</h3>
+          <ol>
+            <li><b>炮台独立索敌。</b>原版中炮台只能攻击基地雷达扫描方向一侧（半圆）的敌人，雷达背面无法开火。改版后每座炮台拥有自己的索敌逻辑：敌人进入射程即自动转向攻击，基地雷达仅作装饰。</li>
+            <li><b>完整汉化。</b>原版 206 条界面文本全部重译为中文，并内嵌中文字体，覆盖主菜单、教程、建造/升级面板、提示与结算界面。</li>
+            <li><b>战场图鉴。</b>在游戏界面下方新增入口，可查看三种炮台 + 能量采集器的三级形态与属性（生命、攻击力、攻击间隔、射程、造价），以及 8 种外星蠕虫的生命、速度、攻击力与攻击间隔。</li>
+          </ol>
+          <h3>数值说明</h3>
+          <ul>
+            <li>炮台攻击力为单发子弹伤害；DPS = 攻击力 ÷ 攻击间隔。</li>
+            <li>能量采集器每 5 秒产出一次资源，数值为单次产量。</li>
+            <li>敌人攻击力为单次啃咬伤害，攻击间隔单位为秒。</li>
+            <li>所有数值取自游戏内实体模板，未做平衡性改动。</li>
+          </ul>
+          <h3>兼容性</h3>
+          <p>游戏以 Ruffle 运行。建议使用 Chrome / Edge / Firefox 最新版；首次加载需要数秒。存档保存在浏览器本地。</p>
+        </div>
+      </div>
+    </div>
+    <footer class="codex-foot">
+      <span>数据来源：游戏内实体模板 · 数值为各兵种基础模板</span>
+      <span class="foot-mark">THE LAST SHELTER · FIELD CODEX</span>
+    </footer>
+  </section>
+</div>
+
+<script src="data/codex.js"></script>
+<script src="vendor/ruffle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

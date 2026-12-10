@@ -1,0 +1,322 @@
+            trait method QName(PrivateNamespace("*","87"),"OnAddedToStage")
+               dispid 0
+               method
+                  name null
+                  param QName(PackageNamespace("flash.events"),"Event")
+                  returns QName(PackageNamespace(""),"void")
+                  
+                  body
+                     maxstack 6
+                     localcount 11
+                     initscopedepth 10
+                     maxscopedepth 11
+                     
+                     code
+                        pushfalse
+                        pushtrue
+                        setlocal 9
+                        jump ofs0010
+                        getglobalscope
+                        coerce_a
+                        greaterthan
+                        inclocal_i 6
+                        kill 8
+                        bitand
+               ofs0010:
+                        setlocal 10
+                        getlocal0
+                        pushscope
+                        pushbyte 0
+                        setlocal 6
+                        pushnull
+                        coerce QName(PackageNamespace("Colony.Objects"),"B_I_Tile")
+                        setlocal 7
+                        pushnull
+                        coerce QName(PackageNamespace("flash.display"),"Bitmap")
+                        setlocal 8
+                        getlocal 9
+                        dup
+                        iftrue ofs002d
+                        pop
+                        getlocal0
+                        convert_b
+               ofs002d:
+                        iffalse ofs0089
+                        findpropstrict QName(PackageNamespace(""),"removeEventListener")
+                        getlex QName(PackageNamespace("flash.events"),"Event")
+                        getproperty QName(PackageNamespace(""),"ADDED_TO_STAGE")
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","87"),"OnAddedToStage")
+                        pushfalse
+                        callpropvoid QName(PackageNamespace(""),"removeEventListener"), 3
+                        getlocal 9
+                        dup
+                        iftrue ofs004a
+                        pop
+                        getlocal2
+                        convert_b
+               ofs004a:
+                        iffalse ofs0071
+                        getlex QName(PrivateNamespace("*","87"),"m_bitmaps")
+                        pushnull
+                        ifne ofs0071
+                        getlocal 10
+                        dup
+                        iffalse ofs0060
+                        pop
+                        getlocal3
+                        convert_b
+               ofs0060:
+                        iftrue ofs0071
+                        findpropstrict QName(PrivateNamespace("*","87"),"CreateBitmaps")
+                        callpropvoid QName(PrivateNamespace("*","87"),"CreateBitmaps"), 0
+                        getlocal 9
+                        iffalse ofs0089
+               ofs0071:
+                        getlex QName(PackageNamespace(""),"numChildren")
+                        pushbyte 0
+                        ifngt ofs0089
+                        getlocal 10
+                        dup
+                        iffalse ofs0084
+                        pop
+                        getlocal3
+                        convert_b
+               ofs0084:
+                        iftrue ofs0089
+                        returnvoid
+               ofs0089:
+                        pushbyte 0
+                        setlocal2
+                        findpropstrict QName(PackageNamespace("Colony.Objects"),"B_I_Top")
+                        constructprop QName(PackageNamespace("Colony.Objects"),"B_I_Top"), 0
+                        coerce QName(PackageNamespace("flash.display"),"MovieClip")
+                        setlocal3
+                        getlocal 9
+                        dup
+                        iftrue ofs00a0
+                        pop
+                        getlocal1
+                        convert_b
+               ofs00a0:
+                        iffalse ofs00b8
+                        findpropstrict QName(PackageNamespace(""),"addChild")
+                        getlocal3
+                        callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                        getlocal 9
+                        dup
+                        iftrue ofs00b4
+                        pop
+                        getlocal2
+                        convert_b
+               ofs00b4:
+                        iffalse ofs00da
+               ofs00b8:
+                        getlocal2
+                        getlocal 9
+                        iffalse ofs00d9
+                        getlex QName(PackageNamespace(""),"Math")
+                        getlocal3
+                        getproperty QName(PackageNamespace(""),"height")
+                        decrement
+                        callproperty QName(PackageNamespace(""),"floor"), 1
+                        add
+                        convert_i
+                        getlocal 9
+                        dup
+                        iftrue ofs00d5
+                        pop
+                        getlocal0
+                        convert_b
+               ofs00d5:
+                        iffalse ofs00dc
+               ofs00d9:
+                        setlocal2
+               ofs00da:
+                        pushbyte 7
+               ofs00dc:
+                        setlocal 4
+                        jump ofs0204
+               ofs00e2:
+                        label
+                        getlocal0
+                        getproperty QName(PrivateNamespace("*","87"),"m_data")
+                        getlocal 4
+                        getproperty MultinameL([PrivateNamespace("*","87"),PackageNamespace(""),Namespace("http://adobe.com/AS3/2006/builtin"),PrivateNamespace("*","193"),PackageNamespace("ColonyCommon.GUI"),PackageInternalNs("ColonyCommon.GUI"),ProtectedNamespace("ColonyCommon.GUI:WaveInformer"),StaticProtectedNs("ColonyCommon.GUI:WaveInformer"),StaticProtectedNs("flash.display:MovieClip"),StaticProtectedNs("flash.display:Sprite"),StaticProtectedNs("flash.display:DisplayObjectContainer"),StaticProtectedNs("flash.display:InteractiveObject"),StaticProtectedNs("flash.display:DisplayObject"),StaticProtectedNs("flash.events:EventDispatcher")])
+                        convert_i
+                        dup
+                        getlocal 10
+                        iftrue ofs0123
+                        iftrue ofs0115
+                        getlocal 9
+                        iffalse ofs01e5
+                        pop
+                        getlocal 9
+                        iffalse ofs0204
+                        pushbyte 0
+                        jump ofs0115
+                        inclocal_i 7
+                        checkfilter
+                        coerce_s
+                        getlocal 8
+                        kill 9
+                        kill 2
+               ofs0115:
+                        convert_i
+                        getlocal 10
+                        iftrue ofs01e5
+                        dup
+                        getlocal 9
+                        iffalse ofs0208
+               ofs0123:
+                        setlocal 6
+                        pushbyte 0
+                        getlocal 10
+                        dup
+                        iffalse ofs0131
+                        pop
+                        getlocal3
+                        convert_b
+               ofs0131:
+                        iftrue ofs0208
+                        ifngt ofs01e3
+                        getlocal 9
+                        dup
+                        iftrue ofs0143
+                        pop
+                        getlocal0
+                        convert_b
+               ofs0143:
+                        iffalse ofs0204
+                        findpropstrict QName(PackageNamespace("Colony.Objects"),"B_I_Tile")
+                        constructprop QName(PackageNamespace("Colony.Objects"),"B_I_Tile"), 0
+                        coerce QName(PackageNamespace("Colony.Objects"),"B_I_Tile")
+                        dup
+                        setlocal 7
+                        getproperty QName(PackageNamespace(""),"text")
+                        pushstring "× "
+                        getlocal 6
+                        add
+                        setproperty QName(PackageNamespace(""),"text")
+                        findpropstrict QName(PackageNamespace("flash.display"),"Bitmap")
+                        getlex QName(PrivateNamespace("*","87"),"m_bitmaps")
+                        getlocal 4
+                        getproperty MultinameL([PrivateNamespace("*","87"),PackageNamespace(""),Namespace("http://adobe.com/AS3/2006/builtin"),PrivateNamespace("*","193"),PackageNamespace("ColonyCommon.GUI"),PackageInternalNs("ColonyCommon.GUI"),ProtectedNamespace("ColonyCommon.GUI:WaveInformer"),StaticProtectedNs("ColonyCommon.GUI:WaveInformer"),StaticProtectedNs("flash.display:MovieClip"),StaticProtectedNs("flash.display:Sprite"),StaticProtectedNs("flash.display:DisplayObjectContainer"),StaticProtectedNs("flash.display:InteractiveObject"),StaticProtectedNs("flash.display:DisplayObject"),StaticProtectedNs("flash.events:EventDispatcher")])
+                        constructprop QName(PackageNamespace("flash.display"),"Bitmap"), 1
+                        coerce QName(PackageNamespace("flash.display"),"Bitmap")
+                        setlocal 8
+                        getlocal 10
+                        iftrue ofs01ce
+                        getlocal 7
+                        getproperty QName(PackageNamespace(""),"icon")
+                        pushbyte 0
+                        callpropvoid QName(PackageNamespace(""),"removeChildAt"), 1
+                        getlocal 9
+                        dup
+                        iftrue ofs018a
+                        pop
+                        getlocal1
+                        convert_b
+               ofs018a:
+                        iffalse ofs01b9
+                        getlocal 7
+                        getproperty QName(PackageNamespace(""),"icon")
+                        getlocal 8
+                        callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                        getlocal 9
+                        dup
+                        iftrue ofs01a2
+                        pop
+                        getlocal1
+                        convert_b
+               ofs01a2:
+                        iffalse ofs01ce
+                        getlocal 7
+                        getlocal2
+                        setproperty QName(PackageNamespace(""),"y")
+                        getlocal 9
+                        dup
+                        iftrue ofs01b5
+                        pop
+                        getlocal2
+                        convert_b
+               ofs01b5:
+                        iffalse ofs01e3
+               ofs01b9:
+                        findpropstrict QName(PackageNamespace(""),"addChild")
+                        getlocal 7
+                        callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                        getlocal 9
+                        dup
+                        iftrue ofs01ca
+                        pop
+                        getlocal2
+                        convert_b
+               ofs01ca:
+                        iffalse ofs01e3
+               ofs01ce:
+                        getlocal2
+                        getlocal 9
+                        iffalse ofs01e2
+                        getlex QName(PackageNamespace(""),"Math")
+                        getlocal 7
+                        getproperty QName(PackageNamespace(""),"height")
+                        callproperty QName(PackageNamespace(""),"floor"), 1
+                        decrement
+                        add
+                        convert_i
+               ofs01e2:
+                        setlocal2
+               ofs01e3:
+                        getlocal 4
+               ofs01e5:
+                        decrement_i
+                        getlocal 9
+                        dup
+                        iftrue ofs01f0
+                        pop
+                        getlocal1
+                        convert_b
+               ofs01f0:
+                        iffalse ofs0206
+                        setlocal 4
+                        getlocal 9
+                        dup
+                        iftrue ofs0200
+                        pop
+                        getlocal1
+                        convert_b
+               ofs0200:
+                        iffalse ofs020c
+               ofs0204:
+                        getlocal 4
+               ofs0206:
+                        pushbyte 0
+               ofs0208:
+                        ifge ofs00e2
+               ofs020c:
+                        findpropstrict QName(PackageNamespace("Colony.Objects"),"B_I_Bottom")
+                        constructprop QName(PackageNamespace("Colony.Objects"),"B_I_Bottom"), 0
+                        coerce QName(PackageNamespace("flash.display"),"MovieClip")
+                        jump ofs0220
+                        kill 4
+                        pop
+                        bitand
+                        urshift
+                        getlocal0
+                        popscope
+               ofs0220:
+                        dup
+                        setlocal 5
+                        getlocal2
+                        setproperty QName(PackageNamespace(""),"y")
+                        getlocal 10
+                        iftrue ofs0233
+                        findpropstrict QName(PackageNamespace(""),"addChild")
+                        getlocal 5
+                        callpropvoid QName(PackageNamespace(""),"addChild"), 1
+               ofs0233:
+                        returnvoid
+                     end ; code
+                  end ; body
+               end ; method

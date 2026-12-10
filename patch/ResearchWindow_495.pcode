@@ -1,0 +1,256 @@
+                              trait method QName(PrivateNamespace("*","28"),"RenderResearch")
+                                 dispid 0
+                                 method
+                                    name null
+                                    param QName(PackageNamespace(""),"int")
+                                    returns QName(PackageNamespace(""),"void")
+                                    
+                                    body
+                                       maxstack 6
+                                       localcount 11
+                                       initscopedepth 5
+                                       maxscopedepth 6
+                                       
+                                       code
+                                          pushfalse
+                                          pushtrue
+                                          setlocal 9
+                                          jump ofs0010
+                                          declocal_i 8
+                                          increment_i
+                                          not
+                                          urshift
+                                          setlocal2
+                                          inclocal 2
+                                 ofs0010:
+                                          setlocal 10
+                                          getlocal0
+                                          pushscope
+                                          pushnull
+                                          coerce_s
+                                          setlocal 4
+                                          pushfalse
+                                          setlocal 5
+                                          pushnull
+                                          coerce QName(PackageNamespace("flash.text"),"TextField")
+                                          setlocal 6
+                                          pushbyte 0
+                                          setlocal 7
+                                          pushbyte 0
+                                          setlocal 8
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_reseach")
+                                          getlocal1
+                                          getproperty MultinameL([PrivateNamespace("*","28"),PackageNamespace(""),PrivateNamespace("*","148"),PackageNamespace("Colony"),PackageInternalNs("Colony"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("Colony:ResearchWindow"),StaticProtectedNs("Colony:ResearchWindow"),StaticProtectedNs("FGKit:Widget")])
+                                          convert_i
+                                          setlocal2
+                                          getlocal 9
+                                          dup
+                                          iftrue ofs003c
+                                          pop
+                                          getlocal0
+                                          convert_b
+                                 ofs003c:
+                                          iffalse ofs005a
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_gui")
+                                          pushstring "line_0"
+                                          getlocal1
+                                          pushbyte 1
+                                          add
+                                          add
+                                          callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                          getlex QName(PackageNamespace("flash.display"),"MovieClip")
+                                          astypelate
+                                          getlocal2
+                                          pushbyte 1
+                                          add
+                                          callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                                 ofs005a:
+                                          pushbyte 1
+                                          setlocal3
+                                          jump ofs01b4
+                                 ofs0061:
+                                          label
+                                          getlocal0
+                                          getlocal1
+                                          getlocal3
+                                          callproperty QName(PrivateNamespace("*","28"),"GetNamePostfix"), 2
+                                          getlocal 9
+                                          dup
+                                          iftrue ofs0073
+                                          pop
+                                          getlocal0
+                                          convert_b
+                                 ofs0073:
+                                          iffalse ofs0078
+                                          coerce_s
+                                 ofs0078:
+                                          setlocal 4
+                                          getlocal 10
+                                          iftrue ofs0097
+                                          getlocal2
+                                          getlocal 9
+                                          iffalse ofs01b5
+                                          getlocal3
+                                          getlocal 9
+                                          iffalse ofs01b7
+                                          greaterequals
+                                          setlocal 5
+                                          getlocal 9
+                                          iffalse ofs00f4
+                                 ofs0097:
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_gui")
+                                          getlocal 10
+                                          iftrue ofs00d3
+                                          pushstring "btn"
+                                          getlocal 4
+                                          add
+                                          getlocal 9
+                                          iffalse ofs00df
+                                          callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                          getlocal 5
+                                          not
+                                          setproperty QName(PackageNamespace(""),"visible")
+                                          getlocal 10
+                                          iftrue ofs00f4
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_gui")
+                                          getlocal 9
+                                          iffalse ofs00f8
+                                          jump ofs00d3
+                                          declocal_i 9
+                                          inclocal 3
+                                          setlocal 7
+                                          inclocal 7
+                                          not
+                                          pushundefined
+                                 ofs00d3:
+                                          pushstring "gold"
+                                          getlocal 4
+                                          add
+                                          getlocal 9
+                                          iffalse ofs00fe
+                                 ofs00df:
+                                          callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                          getlocal 5
+                                          setproperty QName(PackageNamespace(""),"visible")
+                                          getlocal 10
+                                          dup
+                                          iffalse ofs00f0
+                                          pop
+                                          getlocal1
+                                          convert_b
+                                 ofs00f0:
+                                          iftrue ofs01bb
+                                 ofs00f4:
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_gui")
+                                 ofs00f8:
+                                          pushstring "text"
+                                          getlocal 4
+                                          add
+                                 ofs00fe:
+                                          callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                          getlex QName(PackageNamespace("flash.text"),"TextField")
+                                          astypelate
+                                          coerce QName(PackageNamespace("flash.text"),"TextField")
+                                          setlocal 6
+                                          getlocal 5
+                                          iffalse ofs012e
+                                          getlocal 6
+                                          pushbyte 0
+                                          setproperty QName(PackageNamespace(""),"textColor")
+                                          getlocal 9
+                                          iffalse ofs018d
+                                          getlocal 6
+                                          pushstring "等级 "
+                                          getlocal3
+                                          add
+                                          setproperty QName(PackageNamespace(""),"text")
+                                          getlocal 9
+                                          iffalse ofs01b4
+                                          jump ofs01b2
+                                 ofs012e:
+                                          getlex QName(PackageNamespace("ColonyCommon"),"Researches")
+                                          getlocal1
+                                          getlocal3
+                                          callproperty QName(PackageNamespace(""),"GetResearchCost"), 2
+                                          getlocal 9
+                                          dup
+                                          iftrue ofs0141
+                                          pop
+                                          getlocal3
+                                          convert_b
+                                 ofs0141:
+                                          iffalse ofs0167
+                                          convert_i
+                                          getlocal 9
+                                          dup
+                                          iftrue ofs0150
+                                          pop
+                                          getlocal3
+                                          convert_b
+                                 ofs0150:
+                                          iffalse ofs0166
+                                          setlocal 7
+                                          getlex QName(PackageNamespace("ColonyCommon"),"Researches")
+                                          getlocal1
+                                          getlocal2
+                                          getlocal3
+                                          callproperty QName(PackageNamespace(""),"GetResearchTotalCost"), 3
+                                          getlocal 10
+                                          iftrue ofs0167
+                                 ofs0166:
+                                          convert_i
+                                 ofs0167:
+                                          setlocal 8
+                                          getlex QName(PackageNamespace("ColonyCommon"),"GuiUtils")
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_gui")
+                                          pushstring "btn"
+                                          getlocal 4
+                                          add
+                                          callproperty QName(PackageNamespace(""),"getChildByName"), 1
+                                          getlex QName(PackageNamespace("flash.display"),"SimpleButton")
+                                          astypelate
+                                          getlocal 8
+                                          getlocal0
+                                          getproperty QName(PrivateNamespace("*","28"),"m_xp")
+                                          lessequals
+                                          callpropvoid QName(PackageNamespace(""),"EnableButton"), 2
+                                          getlocal 10
+                                          iftrue ofs01b2
+                                 ofs018d:
+                                          getlocal 6
+                                          pushint 16777215
+                                          setproperty QName(PackageNamespace(""),"textColor")
+                                          getlocal 10
+                                          iftrue ofs01b4
+                                          jump ofs01a8
+                                          getlocal 4
+                                          bitand
+                                          multiply_i
+                                          declocal_i 7
+                                          declocal_i 4
+                                          inclocal 3
+                                 ofs01a8:
+                                          getlocal 6
+                                          getlocal 7
+                                          pushstring " 经验"
+                                          add
+                                          setproperty QName(PackageNamespace(""),"text")
+                                 ofs01b2:
+                                          inclocal_i 3
+                                 ofs01b4:
+                                          getlocal3
+                                 ofs01b5:
+                                          pushbyte 3
+                                 ofs01b7:
+                                          ifle ofs0061
+                                 ofs01bb:
+                                          returnvoid
+                                       end ; code
+                                    end ; body
+                                 end ; method

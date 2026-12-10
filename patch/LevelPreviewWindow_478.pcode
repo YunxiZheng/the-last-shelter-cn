@@ -1,0 +1,339 @@
+                  trait method QName(ProtectedNamespace("Colony:LevelPreviewWindow"),"CreateControls")
+                     flag OVERRIDE
+                     dispid 0
+                     method
+                        name null
+                        returns QName(PackageNamespace(""),"void")
+                        
+                        body
+                           maxstack 8
+                           localcount 4
+                           initscopedepth 5
+                           maxscopedepth 6
+                           
+                           code
+                              pushfalse
+                              pushtrue
+                              swap
+                              jump ofs0010
+                              getlocal2
+                              rshift
+                              kill 2
+                              inclocal 2
+                              decrement
+                              kill 2
+                     ofs0010:
+                              setlocal2
+                              setlocal3
+                              getlocal0
+                              pushscope
+                              getlocal2
+                              iftrue ofs008f
+                              getlocal0
+                              callsupervoid QName(ProtectedNamespace("FGKit:Widget"),"CreateControls"), 0
+                              getlocal2
+                              dup
+                              iffalse ofs0027
+                              pop
+                              getlocal1
+                              convert_b
+                     ofs0027:
+                              iftrue ofs0057
+                              getlocal0
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"Level_Preview")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"Level_Preview"), 0
+                              initproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal2
+                              dup
+                              iffalse ofs003e
+                              pop
+                              getlocal3
+                              convert_b
+                     ofs003e:
+                              iftrue ofs008f
+                              getlex QName(ProtectedNamespace("FGKit:Widget"),"m_container")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              callpropvoid QName(PackageNamespace(""),"addChild"), 1
+                              getlocal3
+                              dup
+                              iftrue ofs0053
+                              pop
+                              getlocal3
+                              convert_b
+                     ofs0053:
+                              iffalse ofs007a
+                     ofs0057:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal2
+                              dup
+                              iffalse ofs0063
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs0063:
+                              iftrue ofs007d
+                              getproperty QName(PackageNamespace(""),"images")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_levelId")
+                              pushbyte 1
+                              add
+                              callpropvoid QName(PackageNamespace(""),"gotoAndStop"), 1
+                              getlocal3
+                              iffalse ofs008f
+                     ofs007a:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                     ofs007d:
+                              getproperty QName(PackageNamespace(""),"btn_normal")
+                              getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                              getproperty QName(PackageNamespace(""),"CLICK")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"OnFightClick")
+                              pushfalse
+                              pushbyte 0
+                              pushtrue
+                              callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                     ofs008f:
+                              getlocal0
+                              callproperty QName(PackageNamespace(""),"GetStars"), 0
+                              getlocal3
+                              dup
+                              iftrue ofs009d
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs009d:
+                              iffalse ofs00a2
+                              convert_i
+                     ofs00a2:
+                              setlocal1
+                              getlocal3
+                              iffalse ofs023a
+                              getlocal0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_0")
+                              getlocal1
+                              pushbyte 0
+                              greaterthan
+                              callpropvoid QName(PrivateNamespace("*","18"),"ShowStar"), 2
+                              getlocal0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_1")
+                              getlocal1
+                              pushbyte 1
+                              greaterthan
+                              callpropvoid QName(PrivateNamespace("*","18"),"ShowStar"), 2
+                              getlocal0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_2")
+                              getlocal1
+                              pushbyte 2
+                              greaterthan
+                              callpropvoid QName(PrivateNamespace("*","18"),"ShowStar"), 2
+                              getlocal0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"big_star")
+                              getlocal1
+                              pushbyte 4
+                              equals
+                              callpropvoid QName(PrivateNamespace("*","18"),"ShowStar"), 2
+                              findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"tooltip_pw_01")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"tooltip_pw_01"), 0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"big_star")
+                              constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 2
+                              pop
+                              findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03"), 0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_0")
+                              constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 2
+                              pop
+                              findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03"), 0
+                              jump ofs011d
+                              nextvalue
+                              astypelate
+                              convert_u
+                              setlocal2
+                              pushnull
+                              bitxor
+                     ofs011d:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_1")
+                              constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 2
+                              pop
+                              getlocal2
+                              dup
+                              iffalse ofs0130
+                              pop
+                              getlocal3
+                              convert_b
+                     ofs0130:
+                              iftrue ofs020c
+                              findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"tooltip_pw_03"), 0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"star_2")
+                              constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 2
+                              pop
+                              getlocal2
+                              iftrue ofs0182
+                              getlocal0
+                              callproperty QName(PrivateNamespace("*","18"),"IsUltimateAllowed"), 0
+                              iftrue ofs0182
+                              getlocal3
+                              dup
+                              iftrue ofs015e
+                              pop
+                              getlocal1
+                              convert_b
+                     ofs015e:
+                              iffalse ofs01ea
+                              findpropstrict QName(PackageNamespace("FGKit"),"Tooltip")
+                              findpropstrict QName(PackageNamespace("Colony.Objects"),"tooltip_pw_02")
+                              constructprop QName(PackageNamespace("Colony.Objects"),"tooltip_pw_02"), 0
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getproperty QName(PackageNamespace(""),"ultimate_lock")
+                              constructprop QName(PackageNamespace("FGKit"),"Tooltip"), 2
+                              pop
+                              getlocal2
+                              dup
+                              iffalse ofs017e
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs017e:
+                              iftrue ofs023a
+                     ofs0182:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal3
+                              iffalse ofs01fa
+                              getproperty QName(PackageNamespace(""),"title")
+                              pushstring "任务 "
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_levelId")
+                              pushbyte 1
+                              add
+                              add
+                              setproperty QName(PackageNamespace(""),"text")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal2
+                              dup
+                              iffalse ofs01a6
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs01a6:
+                              iftrue ofs01d8
+                              getproperty QName(PackageNamespace(""),"close")
+                              getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                              getproperty QName(PackageNamespace(""),"CLICK")
+                              getlex QName(PackageNamespace(""),"DefaultCloseHandler")
+                              pushfalse
+                              pushbyte 0
+                              pushtrue
+                              callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                              getlocal3
+                              dup
+                              iftrue ofs01c4
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs01c4:
+                              iffalse ofs023a
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal2
+                              dup
+                              iffalse ofs01d4
+                              pop
+                              getlocal1
+                              convert_b
+                     ofs01d4:
+                              iftrue ofs020f
+                     ofs01d8:
+                              getproperty QName(PackageNamespace(""),"easy_off")
+                              getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                              getproperty QName(PackageNamespace(""),"CLICK")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"OnEasyClick")
+                              pushfalse
+                              pushbyte 0
+                              pushtrue
+                              callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                     ofs01ea:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                              getlocal2
+                              dup
+                              iffalse ofs01f6
+                              pop
+                              getlocal0
+                              convert_b
+                     ofs01f6:
+                              iftrue ofs020f
+                     ofs01fa:
+                              getproperty QName(PackageNamespace(""),"normal_off")
+                              getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                              getproperty QName(PackageNamespace(""),"CLICK")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"OnNormalClick")
+                              pushfalse
+                              pushbyte 0
+                              pushtrue
+                              callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                     ofs020c:
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"m_gui")
+                     ofs020f:
+                              getproperty QName(PackageNamespace(""),"ultimate_off")
+                              getlex QName(PackageNamespace("flash.events"),"MouseEvent")
+                              getproperty QName(PackageNamespace(""),"CLICK")
+                              getlocal0
+                              getproperty QName(PrivateNamespace("*","18"),"OnUltimateClick")
+                              pushfalse
+                              pushbyte 0
+                              pushtrue
+                              callpropvoid QName(PackageNamespace(""),"addEventListener"), 5
+                              jump ofs022d
+                              decrement_i
+                              inclocal 2
+                              istypelate
+                              getlocal2
+                              kill 2
+                              negate_i
+                     ofs022d:
+                              getlocal3
+                              dup
+                              iftrue ofs0236
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs0236:
+                              iffalse ofs023f
+                     ofs023a:
+                              getlocal0
+                              callpropvoid QName(PrivateNamespace("*","18"),"RenderDifficulty"), 0
+                     ofs023f:
+                              returnvoid
+                           end ; code
+                        end ; body
+                     end ; method

@@ -1,0 +1,24 @@
+# 本地工具与下载的原版（不入库）
+tools/
+build/
+src/original.swf
+
+# 反编译 / P-code / 校验中间产物
+decomp_scripts/
+decomp_assets/
+verify_*/
+v_*/
+pcode_*/
+as_*/
+data/units/
+data/symbols/
+fonts/test-subset.ttf
+
+# 临时文件
+__pycache__/
+*.pyc
+*.log
+*.tmp
+docs/shot_*.png
+docs/state*.png
+docs/test_*.png

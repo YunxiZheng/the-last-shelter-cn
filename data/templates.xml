@@ -1,0 +1,939 @@
+﻿<templates>
+	<template friendlyName="_del" group="Terrain" layer="100" name="Sand">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic"/>
+	</template>
+	<template entityName="base" friendlyName="Base0" group="Buildings" layer="120" name="Base">
+		<graphic className="ColonyCommon::BuildingGraphic">
+			<properties movieClip="Main_Base"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="400"/>
+		</behaviour>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-29.703786497456157 -23.987271507946616,-3.8481953605373462 -37.45372522509183,36.55116579089827 -11.86746316251589,34.12720412181213 13.988127974402914,-2.7708790631657507 35.53445392183528,-27.27982482837005 27.72391076589105"/>
+		</collision>
+	</template>
+	<template friendlyName="Plant_1" group="Terrain" layer="110" name="Plant1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Enemy" group="Enemies" layer="130" name="Enemy">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_01"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="150"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties speed="70"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="7"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="FastBullet" group="Weapons" layer="140" name="Bullet">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bullet1"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.05" damage="30" explosionTemplate="Blood_0,Blood_1,Blood_2" speed="800"/>
+		</behaviour>
+	</template>
+	<template friendlyName="NavPoint" group="Terrain" layer="161" name="NavPoint" visible="false">
+		<graphic className="ColonyCommon::NavPointGraphic"/>
+	</template>
+	<template friendlyName="FastWeapon0" group="Weapons" layer="120" name="FastWeapon">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="FastWeapon0" shootFrames="2 3,4 5"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+	</template>
+	<template friendlyName="HeavyWeapon0" group="Weapons" layer="120" name="HeavyWeapon">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="HeavyWeapon0" shootFrames="2 6"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="350"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketWeapon0" group="Weapons" layer="120" name="RocketWeapon">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="RocketWeapon0"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="200"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketBullet" group="Weapons" layer="140" name="RocketBullet">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bullet3"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.01" damage="2000" damageRadius="20" explosionTemplate="Explosion2" speed="250"/>
+		</behaviour>
+	</template>
+	<template friendlyName="BigEnemy" group="Enemies" layer="130" name="BigEnemy">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_03"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="2700"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties speed="20"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="20"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="MoneySource0" group="Buildings" layer="120" name="MoneySource">
+		<graphic className="ColonyCommon::BuildingGraphic">
+			<properties movieClip="Miner"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"/>
+		</collision>
+	</template>
+	<template friendlyName="Explosion2" group="Weapons" layer="160" name="Explosion2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion2"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="HeavyBullet" group="Weapons" layer="140" name="HeavyBullet">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet2"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties damage="800" explosionTemplate="Explosion1" speed="500"/>
+		</behaviour>
+	</template>
+	<template friendlyName="Plant2" group="Terrain" layer="110" name="Plant2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_3" group="Terrain" layer="110" name="Plant_3">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_3"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_01" group="Terrain" layer="101" name="Grass_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_02" group="Terrain" layer="101" name="Grass_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_03" group="Terrain" layer="101" name="Grass_03">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_03"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_04" group="Terrain" layer="101" name="Grass_04">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_04"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_1_1" group="Terrain" layer="111" name="Trees_1_1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_1_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_2_1" group="Terrain" layer="111" name="Trees_2_1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_2_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_1" group="Terrain" layer="111" name="Trees_3_1_clone">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_01" group="Terrain" layer="109" name="Stones_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_02" group="Terrain" layer="109" name="Stones_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_1_2" group="Terrain" layer="111" name="Trees_1_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_1_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_1_3" group="Terrain" layer="111" name="Trees_1_3">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_1_3"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_1_4" group="Terrain" layer="111" name="Trees_1_4">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_1_4"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_1_5" group="Terrain" layer="111" name="Trees_1_5">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_1_5"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_2_2" group="Terrain" layer="111" name="Trees_2_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_2_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Ravine_01" group="Terrain" layer="112" name="Ravine_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Ravine_01"/>
+		</graphic>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-14.21347291761495 -15.97769685935367,55.882111970869346 18.159763313609343,-11.937642239417386 56.84888484296755"/>
+		</collision>
+	</template>
+	<template friendlyName="Stones_04" group="Terrain" layer="109" name="Stones_04">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_04"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_05" group="Terrain" layer="109" name="Stones_05">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_05"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_06" group="Terrain" layer="109" name="Stones_06">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_06"/>
+		</graphic>
+	</template>
+	<template friendlyName="Rock_01" group="Terrain" layer="109" name="Rock_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Rock_01"/>
+		</graphic>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-130 0,0 -120,130 -50,130 0,0 20,0 100,-40 100"/>
+		</collision>
+	</template>
+	<template friendlyName="Grass_05" group="Terrain" layer="101" name="Grass_05">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_05"/>
+		</graphic>
+	</template>
+	<template friendlyName="Rock_02" group="Terrain" layer="109" name="Rock_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Rock_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Rock_03" group="Terrain" layer="109" name="Rock_03">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Rock_03"/>
+		</graphic>
+	</template>
+	<template friendlyName="Rock_04" group="Terrain" layer="109" name="Rock_04">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Rock_04"/>
+		</graphic>
+	</template>
+	<template friendlyName="Rock_05" group="Terrain" layer="109" name="Rock_05">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Rock_05"/>
+		</graphic>
+	</template>
+	<template friendlyName="Explosion1" group="Weapons" layer="160" name="Explosion1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion1"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Explosion0" group="Weapons" layer="160" name="Explosion0">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion0"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Grass_05" group="Terrain" layer="101" name="Grass_05">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_05"/>
+		</graphic>
+	</template>
+	<template friendlyName="Map_level_01" group="Terrain" layer="101" name="Map_level_01">
+		<graphic className="FGKit.Graphics::StaticBitmapGraphic">
+			<properties bitmap="Map_level_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="FastBullet_Upg_01" group="Weapons" layer="140" name="FastBullet_Upg_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet1_2"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.05" damage="45" explosionTemplate="Blood_0,Blood_1,Blood_2" speed="1000"/>
+		</behaviour>
+	</template>
+	<template friendlyName="FastBullet_Upg_02" group="Weapons" layer="140" name="FastBullet_Upg_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet1_3"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.05" damage="60" explosionTemplate="Blood_0,Blood_1,Blood_2" speed="1200"/>
+		</behaviour>
+	</template>
+	<template friendlyName="HeavyBullet_Upg_01" group="Weapons" layer="140" name="HeavyBullet_Upg_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet2_2"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties damage="1200" explosionTemplate="Explosion1" speed="500"/>
+		</behaviour>
+	</template>
+	<template friendlyName="HeavyBullet_Upg_02" group="Weapons" layer="140" name="HeavyBullet_Upg_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet2_3"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties damage="1600" explosionTemplate="Explosion1" speed="500"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketBullet_Upg_01" group="Weapons" layer="140" name="RocketBullet_Upg_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet3_2"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.01" damage="3000" damageRadius="20" explosionTemplate="Explosion2" speed="250"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketBullet_Upg_02" group="Weapons" layer="140" name="RocketBullet_Upg_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Bullet3_3"/>
+		</graphic>
+		<behaviour className="ColonyCommon::BulletBehaviour">
+			<properties bias="0.01" damage="4000" damageRadius="20" explosionTemplate="Explosion2" speed="250"/>
+		</behaviour>
+	</template>
+	<template friendlyName="MidEnemy" group="Enemies" layer="130" name="MidEnemy">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_02"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="700"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties speed="30"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="12"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template entityName="terrain" friendlyName="Terrain" group="Terrain" layer="100" name="Terrain">
+		<graphic className="ColonyCommon::TerrainGraphic">
+			<properties blendMap="ExampleBlendMap" energyMap="TerrainMap2" groundMap="TerrainMap1"/>
+		</graphic>
+	</template>
+	<template friendlyName="" group="Buildings" layer="100" name="">
+		<graphic className="FGKit.Graphics::CircleGraphic">
+			<properties fillColor="16724991" lineColor="-10092544" radius="150 150"/>
+		</graphic>
+	</template>
+	<template friendlyName="Damage" group="Weapons" layer="170" name="Damage">
+		<graphic className="FGKit.Graphics::TextGraphic">
+			<properties fontColor="-16711936" fontSize="12" text="2000"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::LifeTimeBehaviour">
+			<properties timeout="2"/>
+		</behaviour>
+	</template>
+	<template entityName="hexaGrid" friendlyName="HexaGrid" group="Terrain" layer="115" name="HexaGrid" visible="false">
+		<graphic className="ColonyCommon::HexaGridGraphic"/>
+	</template>
+	<template friendlyName="Enemy_01" group="Enemies" layer="125" name="Enemy_01">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_01"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="187"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="23" speed="40"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="7"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_02" group="Enemies" layer="126" name="Enemy_02">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_08"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="225"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="26" speed="40"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="10"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_03" group="Enemies" layer="127" name="Enemy_03">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_04"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="395"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="30" speed="37"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties attackFrame="8" damage="15"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_04" group="Enemies" layer="128" name="Enemy_04">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_05"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="853"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="42" speed="33"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties attackInterval="0.3" damage="7"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_05" group="Enemies" layer="129" name="Enemy_05">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_06"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="2091"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="32" speed="31"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="35"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_06" group="Enemies" layer="130" name="Enemy_06">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_02"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="5434"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="40" speed="30"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties attackInterval="0.1"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_07" group="Enemies" layer="131" name="Enemy_07">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_07"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="14460"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="45" speed="23"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties damage="79"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_08" group="Enemies" layer="132" name="Enemy_08">
+		<graphic className="ColonyCommon::EnemyGraphic">
+			<properties movieClip="Bug_03"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="38828"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyWalkBehaviour">
+			<properties attackDistance="55" speed="20"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::EnemyFightBehaviour">
+			<properties attackInterval="0.3" damage="40"/>
+		</behaviour>
+		<behaviour className="ColonyCommon::WeaponTargetBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_01_corpse" group="Enemies" layer="117" name="Enemy_01_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_01_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="ShootingObstacle" group="Weapons" layer="160" name="WeaponCoverage" visible="false">
+		<graphic className="FGKit.Graphics::ShapeGraphic">
+			<properties cacheAsBitmap="false" fillColor="1727987712" lineColor="-65536" lineWidth="2" points="0 0,100 0,100 100,0 100"/>
+		</graphic>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape"/>
+	</template>
+	<template friendlyName="YellowGlow" group="Weapons" layer="159" name="YellowGlow">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties blendMode="add" cyclic="false" movieClip="YellowGlow"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="BlueGlow" group="Weapons" layer="159" name="BlueGlow">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties blendMode="add" cyclic="false" movieClip="BlueGlow"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="FastWeapon1" group="Weapons" layer="120" name="FastWeapon1">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="FastWeapon1" shootFrames="2 3,4 5"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+	</template>
+	<template friendlyName="FastWeapon2" group="Weapons" layer="120" name="FastWeapon2">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="FastWeapon2" shootFrames="2 3,4 5"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+	</template>
+	<template friendlyName="HeavyWeapon1" group="Weapons" layer="120" name="HeavyWeapon1">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="HeavyWeapon1" shootFrames="2 6"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="350"/>
+		</behaviour>
+	</template>
+	<template friendlyName="HeavyWeapon2" group="Weapons" layer="120" name="HeavyWeapon2">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="HeavyWeapon2" shootFrames="2 6"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="350"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketWeapon1" group="Weapons" layer="120" name="RocketWeapon1">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="RocketWeapon1"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="200"/>
+		</behaviour>
+	</template>
+	<template friendlyName="RocketWeapon2" group="Weapons" layer="120" name="RocketWeapon2">
+		<graphic className="ColonyCommon::WeaponGraphic">
+			<properties movieClip="RocketWeapon2"/>
+		</graphic>
+		<behaviour className="ColonyCommon::WeaponBehaviour"/>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="200"/>
+		</behaviour>
+	</template>
+	<template friendlyName="Plant_1_2" group="Terrain" layer="110" name="Plant_1_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_1_3" group="Terrain" layer="110" name="Plant_1_3">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1_3"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_3_1" group="Terrain" layer="110" name="Plant_3_1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_3_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_3_2" group="Terrain" layer="110" name="Plant_3_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_3_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_2_1" group="Terrain" layer="110" name="Plant_2_1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_2_1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_2_2" group="Terrain" layer="110" name="Plant_2_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_2_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_2" group="Terrain" layer="111" name="Trees_3_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_2"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_3" group="Terrain" layer="111" name="Trees_3_3">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_3"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_01" group="Terrain" layer="108" name="Sm_stones_fg_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_02" group="Terrain" layer="108" name="Sm_stones_fg_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_03" group="Terrain" layer="108" name="Sm_stones_fg_03">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_03"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_04" group="Terrain" layer="108" name="Sm_stones_fg_04">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_04"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_05" group="Terrain" layer="108" name="Sm_stones_fg_05">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_05"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_06" group="Terrain" layer="108" name="Sm_stones_fg_06">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_06"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_fg_07" group="Terrain" layer="108" name="Sm_stones_fg_07">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_fg_07"/>
+		</graphic>
+	</template>
+	<template friendlyName="Enemy_02_corpse" group="Enemies" layer="117" name="Enemy_02_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_08_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_03_corpse" group="Enemies" layer="117" name="Enemy_03_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_04_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_04_corpse" group="Enemies" layer="117" name="Enemy_04_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_05_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_05_corpse" group="Enemies" layer="117" name="Enemy_05_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_06_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_06_corpse" group="Enemies" layer="117" name="Enemy_06_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_02_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_07_corpse" group="Enemies" layer="117" name="Enemy_07_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_07_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Enemy_08_corpse" group="Enemies" layer="117" name="Enemy_08_corpse">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="Bug_03_Death"/>
+		</graphic>
+		<behaviour className="ColonyCommon::CorpseBehaviour"/>
+	</template>
+	<template friendlyName="Explosion3" group="Weapons" layer="160" name="Explosion3">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion3"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Explosion4" group="Weapons" layer="160" name="Explosion4">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion4"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Sm_stones_01" group="Terrain" layer="109" name="Sm_stones_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="MoneySource1" group="Buildings" layer="120" name="MoneySource1">
+		<graphic className="ColonyCommon::BuildingGraphic">
+			<properties movieClip="Miner_Upg_01"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"/>
+		</collision>
+	</template>
+	<template friendlyName="MoneySource2" group="Buildings" layer="120" name="MoneySource2">
+		<graphic className="ColonyCommon::BuildingGraphic">
+			<properties movieClip="Miner_Upg_02"/>
+		</graphic>
+		<behaviour className="ColonyCommon::LifeBehaviour">
+			<properties life="300"/>
+		</behaviour>
+		<collision shapeClassName="FGKit.Shapes::PolygonShape">
+			<properties points="-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"/>
+		</collision>
+	</template>
+	<template friendlyName="Stones_07" group="Terrain" layer="109" name="Stones_07">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_07"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_08" group="Terrain" layer="109" name="Stones_08">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_08"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_stones_02" group="Terrain" layer="109" name="Sm_stones_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_stones_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Explosion_Building" group="Weapons" layer="160" name="Explosion_Building">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Explosion_Building"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Blood_0" group="Weapons" layer="160" name="Blood_0">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Blood0"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Blood_1" group="Weapons" layer="160" name="Blood_1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Blood1"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Blood_2" group="Weapons" layer="160" name="Blood_2">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Blood2"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="Grass_dry_01" group="Terrain" layer="101" name="Grass_dry_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_dry_02" group="Terrain" layer="101" name="Grass_dry_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_dry_03" group="Terrain" layer="101" name="Grass_dry_03">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry_03"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_grass_01" group="Terrain" layer="101" name="Sm_grass_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_grass_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Sm_grass_02" group="Terrain" layer="101" name="Sm_grass_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Sm_grass_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="GotMoney" group="Buildings" layer="165" name="GotMoney">
+		<graphic className="ColonyCommon::GotMoneyGraphic">
+			<properties cyclic="false"/>
+		</graphic>
+		<behaviour className="FGKit.Behaviours::RemoveOnLastFrameBehaviour"/>
+	</template>
+	<template friendlyName="RocketSmoke" group="Weapons" layer="139" name="RocketSmoke" updateOrder="1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties cyclic="false" movieClip="RocketSmoke"/>
+		</graphic>
+		<behaviour className="ColonyCommon::RocketSmokeBheaviour"/>
+	</template>
+	<template friendlyName="Stones_09" group="Terrain" layer="109" name="Stones_09">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_09"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_dry2_01" group="Terrain" layer="101" name="Grass_dry2_01">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry2_01"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_dry2_02" group="Terrain" layer="101" name="Grass_dry2_02">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry2_02"/>
+		</graphic>
+	</template>
+	<template friendlyName="Grass_dry2_03" group="Terrain" layer="101" name="Grass_dry2_03">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Grass_dry2_03"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_10" group="Terrain" layer="109" name="Stones_10">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_10"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_1_v1" group="Terrain" layer="110" name="Plant_1_v1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1_v1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_1_2_v1" group="Terrain" layer="110" name="Plant_1_2_v1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1_2_v1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Plant_1_3_v1" group="Terrain" layer="110" name="Plant_1_3_v1">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Plant_1_3_v1"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_11" group="Terrain" layer="109" name="Stones_11">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_11"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_12" group="Terrain" layer="109" name="Stones_12">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_12"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_13" group="Terrain" layer="109" name="Stones_13">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_13"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_14" group="Terrain" layer="109" name="Stones_14">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_14"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_15" group="Terrain" layer="109" name="Stones_15">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_15"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_16" group="Terrain" layer="109" name="Stones_16">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_16"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_17" group="Terrain" layer="109" name="Stones_17">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_17"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_18" group="Terrain" layer="109" name="Stones_18">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_18"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_19" group="Terrain" layer="109" name="Stones_19">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_19"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_20" group="Terrain" layer="109" name="Stones_20">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_20"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_21" group="Terrain" layer="109" name="Stones_21">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_21"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_22" group="Terrain" layer="109" name="Stones_22">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_22"/>
+		</graphic>
+	</template>
+	<template friendlyName="text" group="Buildings" layer="100" name="text">
+		<graphic className="FGKit.Graphics::TextGraphic">
+			<properties text="Sorry, this level is intentionally replaced by a stub in FGL version of the game"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_23" group="Terrain" layer="109" name="Stones_23">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_23"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_24" group="Terrain" layer="109" name="Stones_24">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_24"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_25" group="Terrain" layer="109" name="Stones_25">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_25"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_26" group="Terrain" layer="109" name="Stones_26">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_26"/>
+		</graphic>
+	</template>
+	<template friendlyName="Stones_27" group="Terrain" layer="109" name="Stones_27">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Stones_27"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_1_yellow" group="Terrain" layer="111" name="Trees_3_1_yellow">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_1_yellow"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_2_yellow" group="Terrain" layer="111" name="Trees_3_2_yellow">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_2_yellow"/>
+		</graphic>
+	</template>
+	<template friendlyName="Trees_3_3_yellow" group="Terrain" layer="111" name="Trees_3_3_yellow">
+		<graphic className="FGKit.Graphics::MultiCachedMCGraphic">
+			<properties movieClip="Trees_3_3_yellow"/>
+		</graphic>
+	</template>
+</templates>

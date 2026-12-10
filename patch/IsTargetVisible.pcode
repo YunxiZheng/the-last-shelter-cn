@@ -1,0 +1,111 @@
+               trait method QName(PackageNamespace(""),"IsTargetVisible")
+                  dispid 0
+                  method
+                     name null
+                     param QName(PackageNamespace("FGKit.World"),"Entity")
+                     returns QName(PackageNamespace(""),"Boolean")
+                     
+                     body
+                        maxstack 5
+                        localcount 6
+                        initscopedepth 6
+                        maxscopedepth 7
+                        
+                        code
+                           pushfalse
+                           pushtrue
+                           swap
+                           jump ofs000f
+                           pop
+                           declocal_i 2
+                           setlocal3
+                           inclocal 3
+                           nextvalue
+                           multiply
+                  ofs000f:
+                           setlocal 4
+                           setlocal 5
+                           getlocal0
+                           pushscope
+                           pushnull
+                           coerce QName(PackageNamespace("flash.geom"),"Point")
+                           setlocal3
+                           pushbyte 0
+                           convert_d
+                           setlocal2
+                           getlocal 4
+                           iftrue ofs0038
+                           getlocal1
+                           getlex QName(PackageNamespace("ColonyCommon"),"EnemyWalkBehaviour")
+                           callproperty QName(PackageNamespace(""),"GetBehaviourByClass"), 1
+                           callproperty QName(PackageNamespace(""),"IsActive"), 0
+                           getlocal 4
+                           iftrue ofs00a6
+                           iffalse ofs009f
+                  ofs0038:
+                           getlocal1
+                           callproperty QName(PackageNamespace(""),"GetPosition"), 0
+                           findpropstrict QName(PackageNamespace(""),"GetEntity")
+                           callproperty QName(PackageNamespace(""),"GetEntity"), 0
+                           callproperty QName(PackageNamespace(""),"GetPosition"), 0
+                           callproperty QName(PackageNamespace(""),"subtract"), 1
+                           jump ofs0053
+                           inclocal 2
+                           negate_i
+                           getlocal3
+                           pushnull
+                           istypelate
+                           typeof
+                  ofs0053:
+                           coerce QName(PackageNamespace("flash.geom"),"Point")
+                           setlocal3
+                           getlocal 4
+                           dup
+                           iffalse ofs0060
+                           pop
+                           getlocal2
+                           convert_b
+                  ofs0060:
+                           iftrue ofs0094
+                           getlex QName(PackageNamespace("FGKit"),"Utils")
+                           getlocal3
+                           getlocal0
+                           getproperty QName(PrivateNamespace("*","13"),"m_waveDirection")
+                           callproperty QName(PackageNamespace(""),"Dot"), 2
+                           getlocal 4
+                           iftrue ofs009d
+                           pushbyte -1
+                           ifnlt ofs009f
+                           getlocal 5
+                           dup
+                           iftrue ofs0085
+                           pop
+                           getlocal0
+                           convert_b
+                  ofs0085:
+                           iffalse ofs009f
+                           jump ofs0094
+                           pushundefined
+                           decrement
+                           setlocal3
+                           pop
+                           greaterthan
+                           inclocal 4
+                  ofs0094:
+                           getlex QName(PackageNamespace(""),"VisibleFora")
+                           getlocal 4
+                           iftrue ofs009e
+                  ofs009d:
+                           convert_d
+                  ofs009e:
+                           setlocal2
+                  ofs009f:
+                           getlocal0
+                           getlocal1
+                           getlocal2
+                           callproperty QName(PrivateNamespace("*","13"),"_IsTargetReachable"), 2
+                  ofs00a6:
+                           returnvalue
+                        end ; code
+                     end ; body
+                  end ; method

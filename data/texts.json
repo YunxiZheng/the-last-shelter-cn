@@ -1,0 +1,1650 @@
+[
+ {
+  "id": 17,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 16\nheight 400\ncolor #c2d882\ny 360\n]not"
+ },
+ {
+  "id": 18,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 16\nheight 220\nletterspacing 60\ncolor #c2d882\ny 200\n]DOPPLER"
+ },
+ {
+  "id": 31,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Copy this link"
+ },
+ {
+  "id": 33,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Copy this link"
+ },
+ {
+  "id": 36,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffcbe1ff",
+  "text": "Outgoing links are blocked on this site"
+ },
+ {
+  "id": 37,
+  "font": 30,
+  "height": 280,
+  "align": "center",
+  "color": "#ffcbe1ff",
+  "text": "You can find more games on NotDoppler\n by copy and pasting this address to your browser"
+ },
+ {
+  "id": 38,
+  "font": 30,
+  "height": 300,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"15\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Link</font></p>"
+ },
+ {
+  "id": 41,
+  "font": 30,
+  "height": 420,
+  "align": "left",
+  "color": "#ffffecb6",
+  "text": "After years of hopeless wandering through the galaxy,\n                our detectors finally found a livable planet"
+ },
+ {
+  "id": 45,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#fffff1bd",
+  "text": "Next"
+ },
+ {
+  "id": 47,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Next"
+ },
+ {
+  "id": 49,
+  "font": 30,
+  "height": 420,
+  "align": "left",
+  "color": "#ffffecb6",
+  "text": "We landed to build a settlement,\nwhich would become a new home for mankind"
+ },
+ {
+  "id": 51,
+  "font": 30,
+  "height": 420,
+  "align": "left",
+  "color": "#ffffecb6",
+  "text": "Suddenly they attacked..."
+ },
+ {
+  "id": 61,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "With Sound"
+ },
+ {
+  "id": 64,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "With Sound"
+ },
+ {
+  "id": 68,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Muted"
+ },
+ {
+  "id": 71,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Muted"
+ },
+ {
+  "id": 74,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffcbe1ff",
+  "text": "Choose sound mode"
+ },
+ {
+  "id": 91,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 16\nheight 400\ncolor #c2d882\ny 360\n]not"
+ },
+ {
+  "id": 92,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 16\nheight 220\nletterspacing 60\ncolor #c2d882\ny 200\n]DOPPLER"
+ },
+ {
+  "id": 97,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "You have Experience Points (XP) \nfor research"
+ },
+ {
+  "id": 175,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Main Menu"
+ },
+ {
+  "id": 177,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Main Menu"
+ },
+ {
+  "id": 180,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Research"
+ },
+ {
+  "id": 182,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Research"
+ },
+ {
+  "id": 185,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "More Games"
+ },
+ {
+  "id": 187,
+  "font": 174,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "More Games"
+ },
+ {
+  "id": 190,
+  "font": 174,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"18\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">24 / 45</font></p>"
+ },
+ {
+  "id": 191,
+  "font": 174,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"18\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">14 / 15</font></p>"
+ },
+ {
+  "id": 192,
+  "font": 174,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"18\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">999 XP</font></p>"
+ },
+ {
+  "id": 202,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Ok"
+ },
+ {
+  "id": 204,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Ok"
+ },
+ {
+  "id": 211,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Congratulation!\n\nAll areas are now cleared from \nagressive bugs and the new \nhome for mankind will arise!\n\nNow you can try completing all \nlevels in Ultimate mode."
+ },
+ {
+  "id": 278,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#fffff1bd",
+  "text": "Credits"
+ },
+ {
+  "id": 280,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Credits"
+ },
+ {
+  "id": 283,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#fffff1bd",
+  "text": "More Games"
+ },
+ {
+  "id": 285,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "More Games"
+ },
+ {
+  "id": 288,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#fffff1bd",
+  "text": "Options"
+ },
+ {
+  "id": 290,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Options"
+ },
+ {
+  "id": 293,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#fffff1bd",
+  "text": "Play"
+ },
+ {
+  "id": 295,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Play"
+ },
+ {
+  "id": 297,
+  "font": 30,
+  "height": 220,
+  "align": "center",
+  "color": "#ffdaae02",
+  "text": "© 2012 Toffee Games. All Rights Reserved"
+ },
+ {
+  "id": 313,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"20\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Mission - 15</font></p>"
+ },
+ {
+  "id": 316,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Fight"
+ },
+ {
+  "id": 318,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Fight"
+ },
+ {
+  "id": 358,
+  "font": 30,
+  "height": 260,
+  "align": "center",
+  "color": "#ffcbe1ff",
+  "text": "Choose Difficulty"
+ },
+ {
+  "id": 360,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffffff",
+  "text": "Easy Mode"
+ },
+ {
+  "id": 361,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffcc00",
+  "text": "Easy Mode"
+ },
+ {
+  "id": 364,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffffff",
+  "text": "Normal Mode"
+ },
+ {
+  "id": 365,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffcc00",
+  "text": "Normal Mode"
+ },
+ {
+  "id": 368,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffffff",
+  "text": "Ultimate Mode"
+ },
+ {
+  "id": 369,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffffcc00",
+  "text": "Ultimate Mode"
+ },
+ {
+  "id": 378,
+  "font": 30,
+  "height": 320,
+  "align": "left",
+  "color": "#ffa8a68a",
+  "text": "Ultimate Mode"
+ },
+ {
+  "id": 382,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Ultimade mode\n(get 3 stars in normal or \neasy mode to unlock)"
+ },
+ {
+  "id": 385,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Medal for \nNormal or Easy mode"
+ },
+ {
+  "id": 388,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Medal for \nUltimade mode"
+ },
+ {
+  "id": 391,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Research"
+ },
+ {
+  "id": 415,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">lvl 0</font></p>"
+ },
+ {
+  "id": 416,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Shooting radius</font></p>"
+ },
+ {
+  "id": 417,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Speed of repair</font></p>"
+ },
+ {
+  "id": 418,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Weapons armoring</font></p>"
+ },
+ {
+  "id": 419,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Refund for selling weapon</font></p>"
+ },
+ {
+  "id": 420,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Support recharge time</font></p>"
+ },
+ {
+  "id": 421,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Support power</font></p>"
+ },
+ {
+  "id": 422,
+  "font": 30,
+  "height": 560,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"28\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">455 XP</font></p>"
+ },
+ {
+  "id": 423,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">2 XP</font></p>"
+ },
+ {
+  "id": 424,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">5XP</font></p>"
+ },
+ {
+  "id": 425,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">5 XP</font></p>"
+ },
+ {
+  "id": 426,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">3 XP</font></p>"
+ },
+ {
+  "id": 427,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">9 XP</font></p>"
+ },
+ {
+  "id": 428,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">10 XP</font></p>"
+ },
+ {
+  "id": 429,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">6 XP</font></p>"
+ },
+ {
+  "id": 430,
+  "font": 30,
+  "height": 200,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"10\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">12 XP</font></p>"
+ },
+ {
+  "id": 432,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Cancel"
+ },
+ {
+  "id": 434,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Cancel"
+ },
+ {
+  "id": 437,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Done"
+ },
+ {
+  "id": 439,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Done"
+ },
+ {
+  "id": 1259,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Credits"
+ },
+ {
+  "id": 1260,
+  "font": 30,
+  "height": 440,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"22\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Concept and development:</font></p>"
+ },
+ {
+  "id": 1261,
+  "font": 30,
+  "height": 280,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Music by "
+ },
+ {
+  "id": 1262,
+  "font": 30,
+  "height": 280,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Jack Francis\nSergei Stern\nBjorn Lynne\nMichele Vanni"
+ },
+ {
+  "id": 1263,
+  "font": 30,
+  "height": 280,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Sound by "
+ },
+ {
+  "id": 1264,
+  "font": 30,
+  "height": 280,
+  "align": "right",
+  "color": "#ffffffff",
+  "text": "Supraliminal\nSFX Bible\nSoundgram Post"
+ },
+ {
+  "id": 1265,
+  "font": 30,
+  "height": 280,
+  "align": "left",
+  "color": "#ffffffff",
+  "text": "BLASTWAVE FX \nAirborne Sound \nShockwave-Sound.Com"
+ },
+ {
+  "id": 1270,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Options"
+ },
+ {
+  "id": 1272,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Auto Pause"
+ },
+ {
+  "id": 1274,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Auto Pause"
+ },
+ {
+  "id": 1278,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Music"
+ },
+ {
+  "id": 1279,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Music"
+ },
+ {
+  "id": 1282,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Sound"
+ },
+ {
+  "id": 1283,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Sound"
+ },
+ {
+  "id": 1293,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Slots"
+ },
+ {
+  "id": 1295,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"16\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">New Game</font></p>"
+ },
+ {
+  "id": 1297,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"16\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">New Game</font></p>"
+ },
+ {
+  "id": 1304,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"16\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Continue</font></p>"
+ },
+ {
+  "id": 1306,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"16\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">Continue</font></p>"
+ },
+ {
+  "id": 1308,
+  "font": 30,
+  "height": 200,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"10\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">Lv 9</font></p>"
+ },
+ {
+  "id": 1309,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"13\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\"> 12 / 45</font></p>"
+ },
+ {
+  "id": 1310,
+  "font": 30,
+  "height": 200,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"10\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">Lv 13</font></p>"
+ },
+ {
+  "id": 1311,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"13\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\"> 40 / 45</font></p>"
+ },
+ {
+  "id": 1312,
+  "font": 30,
+  "height": 200,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"10\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">Lv 12</font></p>"
+ },
+ {
+  "id": 1313,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"12\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\"> 27 / 45</font></p>"
+ },
+ {
+  "id": 1314,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"12\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">12 / 15</font></p>"
+ },
+ {
+  "id": 1315,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"13\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\"> 10 / 15</font></p>"
+ },
+ {
+  "id": 1316,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"13\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\"> 4 / 15</font></p>"
+ },
+ {
+  "id": 1318,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff7aa7d0",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"12\" color=\"#7aa7d0\" letterSpacing=\"0.000000\" kerning=\"1\">Delete Slot?</font></p>"
+ },
+ {
+  "id": 1319,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"17\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">Yes</font></p>"
+ },
+ {
+  "id": 1320,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"17\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">Yes</font></p>"
+ },
+ {
+  "id": 1322,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"17\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">No</font></p>"
+ },
+ {
+  "id": 1323,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"17\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">No</font></p>"
+ },
+ {
+  "id": 1332,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Delete current slot"
+ },
+ {
+  "id": 1335,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Options"
+ },
+ {
+  "id": 1337,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Pause"
+ },
+ {
+  "id": 1340,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Current wave / All waves"
+ },
+ {
+  "id": 1343,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Your resources"
+ },
+ {
+  "id": 1346,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Air Support"
+ },
+ {
+  "id": 1348,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Air Support\n(is charging...)"
+ },
+ {
+  "id": 1351,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Hold for 2x speed"
+ },
+ {
+  "id": 1354,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Nuke Air Support"
+ },
+ {
+  "id": 1355,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Nuke Air Support\n(is charging...)"
+ },
+ {
+  "id": 1358,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Energy Unit"
+ },
+ {
+  "id": 1360,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Rocket Launcher"
+ },
+ {
+  "id": 1405,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 1404\nheight 320\ncolor #ffffff\nx 60\ny 300\n]ll"
+ },
+ {
+  "id": 1407,
+  "font": 0,
+  "height": 0,
+  "align": "",
+  "color": "",
+  "text": "[\nfont 1404\nheight 320\ncolor #ffcc00\nx 60\ny 300\n]ll"
+ },
+ {
+  "id": 1411,
+  "font": 1410,
+  "height": 220,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "<p align=\"center\"><font face=\"Arial\" size=\"11\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\">820</font></p>"
+ },
+ {
+  "id": 1414,
+  "font": 30,
+  "height": 300,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"15\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">9999</font></p>"
+ },
+ {
+  "id": 1415,
+  "font": 30,
+  "height": 220,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "wave "
+ },
+ {
+  "id": 1416,
+  "font": 30,
+  "height": 300,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"15\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">11/12</font></p>"
+ },
+ {
+  "id": 1442,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Heavy Weapon"
+ },
+ {
+  "id": 1444,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Rapid-fire minigun"
+ },
+ {
+  "id": 1448,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Restart"
+ },
+ {
+  "id": 1449,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Restart"
+ },
+ {
+  "id": 1451,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Continue"
+ },
+ {
+  "id": 1453,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Continue"
+ },
+ {
+  "id": 1455,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "XP"
+ },
+ {
+  "id": 1456,
+  "font": 30,
+  "height": 180,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "(New experience points)"
+ },
+ {
+  "id": 1457,
+  "font": 30,
+  "height": 500,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"25\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">15</font></p>"
+ },
+ {
+  "id": 1459,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ff7ee4ff",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"13\" color=\"#7ee4ff\" letterSpacing=\"0.000000\" kerning=\"1\">+ 1000</font></p>"
+ },
+ {
+  "id": 1463,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Area Cleaned"
+ },
+ {
+  "id": 1464,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Weapon Stamina"
+ },
+ {
+  "id": 1465,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Invincible Base"
+ },
+ {
+  "id": 1466,
+  "font": 30,
+  "height": 180,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"9\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">(Awarded if lost less than 5 guns)</font></p>"
+ },
+ {
+  "id": 1467,
+  "font": 30,
+  "height": 180,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "(Awarded for full base health)"
+ },
+ {
+  "id": 1468,
+  "font": 30,
+  "height": 180,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "(Awarded for the victory)"
+ },
+ {
+  "id": 1479,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Quit"
+ },
+ {
+  "id": 1480,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Quit"
+ },
+ {
+  "id": 1482,
+  "font": 30,
+  "height": 340,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Mission Progress"
+ },
+ {
+  "id": 1483,
+  "font": 30,
+  "height": 180,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "(Time withstood)"
+ },
+ {
+  "id": 1488,
+  "font": 30,
+  "height": 220,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"11\" color=\"#ff9900\" letterSpacing=\"0.000000\" kerning=\"1\">25</font></p>"
+ },
+ {
+  "id": 1493,
+  "font": 30,
+  "height": 260,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "<p align=\"center\"><font face=\"Arial Black\" size=\"13\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">Now</font></p>"
+ },
+ {
+  "id": 1496,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here, when you are ready"
+ },
+ {
+  "id": 1502,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Now we’re ready to withstand. \n\nClick wave indicator to start fighting!"
+ },
+ {
+  "id": 1503,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ff000000",
+  "text": "Wave indicator\n\nRed bar shows the strength of the incoming wave\n\nHover with mouse to see more info"
+ },
+ {
+  "id": 1506,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "You’ll receive some additional resources for \nsending the next wave before the time runs out"
+ },
+ {
+  "id": 1509,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here to call Air Support"
+ },
+ {
+  "id": 1512,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Air support is ready to help you with smashing blow\n\nUse it wisely as it requires some time to recharge"
+ },
+ {
+  "id": 1515,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click a gun and choose upgrade action"
+ },
+ {
+  "id": 1519,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffd6d6d6",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"12\" color=\"#d6d6d6\" letterSpacing=\"0.000000\" kerning=\"1\">Upgrade your weapons<font color=\"#cbe1ff\"> to increase their <sbr />power and withstand the next wave! </font></font></p>"
+ },
+ {
+  "id": 1526,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click a gun to see possible actions"
+ },
+ {
+  "id": 1531,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "<p align=\"left\"><font face=\"Arial Black\" size=\"12\" color=\"#cbe1ff\" letterSpacing=\"0.000000\" kerning=\"1\">You’ve received energy resources for killing <sbr />aggressive bugs. Use it to repair damaged guns <sbr />and prepare for the next wave. </font></p><p align=\"left\"></p><p align=\"left\"><font face=\"Arial Black\" size=\"12\" color=\"#fa5505\" letterSpacing=\"0.000000\" kerning=\"1\">Click on a damaged gun and choose repair.</font></p>"
+ },
+ {
+  "id": 1534,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ff000000",
+  "text": "Your resources"
+ },
+ {
+  "id": 1535,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ff000000",
+  "text": "You can build guns on \nenergy-powered surface"
+ },
+ {
+  "id": 1537,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffcbe1ff",
+  "text": "Build some rapid-fire miniguns\n\nThey’re ideal against hordes of \nlightweight enemies"
+ },
+ {
+  "id": 1538,
+  "font": 30,
+  "height": 240,
+  "align": "left",
+  "color": "#ff000000",
+  "text": "Click for building rapid-fire minigun\n(costs 100 resources)"
+ },
+ {
+  "id": 1542,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Item is locked"
+ },
+ {
+  "id": 1554,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Click to continue"
+ },
+ {
+  "id": 1555,
+  "font": 30,
+  "height": 600,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Paused"
+ },
+ {
+  "id": 1558,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Paused"
+ },
+ {
+  "id": 1559,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Resume"
+ },
+ {
+  "id": 1560,
+  "font": 30,
+  "height": 400,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Resume"
+ },
+ {
+  "id": 1568,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "New Upgrade"
+ },
+ {
+  "id": 1569,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Heavy weapon can now be \nupgraded for even more power and \nslightly faster reload"
+ },
+ {
+  "id": 1575,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here for building Energy Unit"
+ },
+ {
+  "id": 1577,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Energy Unit"
+ },
+ {
+  "id": 1578,
+  "font": 30,
+  "height": 260,
+  "align": "justify",
+  "color": "#ffcbe1ff",
+  "text": "Energy unit produces some additional resources by \nextracting them from the energy cleft. \n   It’s up to you to find optimal moment during the mission \nto build the energy unit."
+ },
+ {
+  "id": 1585,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Max Upgrade"
+ },
+ {
+  "id": 1586,
+  "font": 30,
+  "height": 260,
+  "align": "justify",
+  "color": "#ffcbe1ff",
+  "text": "Apply second upgrade to your light \nweapon to turn it into a laser gun. "
+ },
+ {
+  "id": 1591,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here for building Rocket Launcher"
+ },
+ {
+  "id": 1593,
+  "font": 30,
+  "height": 360,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "Rocket Launcher"
+ },
+ {
+  "id": 1594,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Powerful rocket explosions are ideal \nagainst strongest enemies. It has a very \nlong reload time though."
+ },
+ {
+  "id": 1599,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Rocket launcher is now \nunleashed to its maximum power \nupgrade"
+ },
+ {
+  "id": 1605,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Irresistible crushing blast and \nimproved reload time"
+ },
+ {
+  "id": 1610,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here to call Nuke Air Support"
+ },
+ {
+  "id": 1612,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Nuke Air Support"
+ },
+ {
+  "id": 1614,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Extreme power of the nuclear \nexplosion at an incredible \nradius."
+ },
+ {
+  "id": 1617,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "New Upgrade"
+ },
+ {
+  "id": 1618,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Upgrade your energy unit to increase \nyour energy income."
+ },
+ {
+  "id": 1622,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Upgrade your energy unit to the \nsecond level increase your \nresources income."
+ },
+ {
+  "id": 1627,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "We now have an upgrade for the \nrocket launcher, which increases \nthe power of rocket explosion."
+ },
+ {
+  "id": 1631,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Click here for building heavy weapons"
+ },
+ {
+  "id": 1633,
+  "font": 30,
+  "height": 360,
+  "align": "left",
+  "color": "#ffff9900",
+  "text": "Heavy Weapon"
+ },
+ {
+  "id": 1634,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Heavy weapon is great against stronger \nenemies, but has slow reload.\n   Keep a good balance between light and \nheavy weapons, and you’ll protect the base."
+ },
+ {
+  "id": 1638,
+  "font": 30,
+  "height": 360,
+  "align": "center",
+  "color": "#ffff9900",
+  "text": "Force Shield"
+ },
+ {
+  "id": 1641,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Click on a gun for applying \nforce shield. It will increase \nweapon armor for 60 seconds."
+ },
+ {
+  "id": 1645,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffffff",
+  "text": "Ok"
+ },
+ {
+  "id": 1647,
+  "font": 30,
+  "height": 320,
+  "align": "center",
+  "color": "#ffffcc00",
+  "text": "Ok"
+ },
+ {
+  "id": 1649,
+  "font": 30,
+  "height": 260,
+  "align": "left",
+  "color": "#ffcbe1ff",
+  "text": "Commander!\n\nAggressors are approaching!\nWe must protect our base!"
+ },
+ {
+  "id": 1668,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Repair"
+ },
+ {
+  "id": 1670,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Repair\n(not required)"
+ },
+ {
+  "id": 1672,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Repair\n(not enough resources)"
+ },
+ {
+  "id": 1675,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Force Field"
+ },
+ {
+  "id": 1677,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Force Field\n(not enough resources)"
+ },
+ {
+  "id": 1679,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Force Field\n(Already enabled)"
+ },
+ {
+  "id": 1682,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Sell"
+ },
+ {
+  "id": 1684,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Upgrade"
+ },
+ {
+  "id": 1686,
+  "font": 30,
+  "height": 240,
+  "align": "center",
+  "color": "#ff000000",
+  "text": "Upgrade\n(not enough resources)"
+ },
+ {
+  "id": 1689,
+  "font": 30,
+  "height": 240,
+  "align": "right",
+  "color": "#ffffcc00",
+  "text": "<p align=\"right\"><font face=\"Arial Black\" size=\"12\" color=\"#ffcc00\" letterSpacing=\"0.000000\" kerning=\"1\">x 90</font></p>"
+ }
+]

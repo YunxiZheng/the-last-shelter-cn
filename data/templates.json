@@ -1,0 +1,1655 @@
+[
+ {
+  "name": "_del",
+  "stats": {},
+  "xml": "<template friendlyName=\"_del\" group=\"Terrain\" layer=\"100\" name=\"Sand\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\"/>\n\t</template>"
+ },
+ {
+  "name": "Base0",
+  "stats": {
+   "movieClip": [
+    "Main_Base"
+   ],
+   "life": [
+    "400"
+   ],
+   "points": [
+    "-29.703786497456157 -23.987271507946616,-3.8481953605373462 -37.45372522509183,36.55116579089827 -11.86746316251589,34.12720412181213 13.988127974402914,-2.7708790631657507 35.53445392183528,-27.27982482837005 27.72391076589105"
+   ]
+  },
+  "xml": "<template entityName=\"base\" friendlyName=\"Base0\" group=\"Buildings\" layer=\"120\" name=\"Base\">\n\t\t<graphic className=\"ColonyCommon::BuildingGraphic\">\n\t\t\t<properties movieClip=\"Main_Base\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"400\"/>\n\t\t</behaviour>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-29.703786497456157 -23.987271507946616,-3.8481953605373462 -37.45372522509183,36.55116579089827 -11.86746316251589,34.12720412181213 13.988127974402914,-2.7708790631657507 35.53445392183528,-27.27982482837005 27.72391076589105\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "Plant_1",
+  "stats": {
+   "movieClip": [
+    "Plant_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1\" group=\"Terrain\" layer=\"110\" name=\"Plant1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Enemy",
+  "stats": {
+   "movieClip": [
+    "Bug_01"
+   ],
+   "life": [
+    "150"
+   ],
+   "speed": [
+    "70"
+   ],
+   "damage": [
+    "7"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy\" group=\"Enemies\" layer=\"130\" name=\"Enemy\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_01\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"150\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties speed=\"70\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"7\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "FastBullet",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bullet1"
+   ],
+   "bias": [
+    "0.05"
+   ],
+   "damage": [
+    "30"
+   ],
+   "explosionTemplate": [
+    "Blood_0,Blood_1,Blood_2"
+   ],
+   "speed": [
+    "800"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastBullet\" group=\"Weapons\" layer=\"140\" name=\"Bullet\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bullet1\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.05\" damage=\"30\" explosionTemplate=\"Blood_0,Blood_1,Blood_2\" speed=\"800\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "NavPoint",
+  "stats": {},
+  "xml": "<template friendlyName=\"NavPoint\" group=\"Terrain\" layer=\"161\" name=\"NavPoint\" visible=\"false\">\n\t\t<graphic className=\"ColonyCommon::NavPointGraphic\"/>\n\t</template>"
+ },
+ {
+  "name": "FastWeapon0",
+  "stats": {
+   "movieClip": [
+    "FastWeapon0"
+   ],
+   "shootFrames": [
+    "2 3,4 5"
+   ],
+   "life": [
+    "300"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastWeapon0\" group=\"Weapons\" layer=\"120\" name=\"FastWeapon\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"FastWeapon0\" shootFrames=\"2 3,4 5\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HeavyWeapon0",
+  "stats": {
+   "movieClip": [
+    "HeavyWeapon0"
+   ],
+   "shootFrames": [
+    "2 6"
+   ],
+   "life": [
+    "350"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyWeapon0\" group=\"Weapons\" layer=\"120\" name=\"HeavyWeapon\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"HeavyWeapon0\" shootFrames=\"2 6\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"350\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketWeapon0",
+  "stats": {
+   "movieClip": [
+    "RocketWeapon0"
+   ],
+   "life": [
+    "200"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketWeapon0\" group=\"Weapons\" layer=\"120\" name=\"RocketWeapon\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"RocketWeapon0\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"200\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketBullet",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bullet3"
+   ],
+   "bias": [
+    "0.01"
+   ],
+   "damage": [
+    "2000"
+   ],
+   "damageRadius": [
+    "20"
+   ],
+   "explosionTemplate": [
+    "Explosion2"
+   ],
+   "speed": [
+    "250"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketBullet\" group=\"Weapons\" layer=\"140\" name=\"RocketBullet\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bullet3\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.01\" damage=\"2000\" damageRadius=\"20\" explosionTemplate=\"Explosion2\" speed=\"250\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "BigEnemy",
+  "stats": {
+   "movieClip": [
+    "Bug_03"
+   ],
+   "life": [
+    "2700"
+   ],
+   "speed": [
+    "20"
+   ],
+   "damage": [
+    "20"
+   ]
+  },
+  "xml": "<template friendlyName=\"BigEnemy\" group=\"Enemies\" layer=\"130\" name=\"BigEnemy\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_03\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"2700\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties speed=\"20\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"20\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "MoneySource0",
+  "stats": {
+   "movieClip": [
+    "Miner"
+   ],
+   "life": [
+    "300"
+   ],
+   "points": [
+    "-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"
+   ]
+  },
+  "xml": "<template friendlyName=\"MoneySource0\" group=\"Buildings\" layer=\"120\" name=\"MoneySource\">\n\t\t<graphic className=\"ColonyCommon::BuildingGraphic\">\n\t\t\t<properties movieClip=\"Miner\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "Explosion2",
+  "stats": {
+   "movieClip": [
+    "Explosion2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion2\" group=\"Weapons\" layer=\"160\" name=\"Explosion2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "HeavyBullet",
+  "stats": {
+   "movieClip": [
+    "Bullet2"
+   ],
+   "damage": [
+    "800"
+   ],
+   "explosionTemplate": [
+    "Explosion1"
+   ],
+   "speed": [
+    "500"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyBullet\" group=\"Weapons\" layer=\"140\" name=\"HeavyBullet\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties damage=\"800\" explosionTemplate=\"Explosion1\" speed=\"500\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "Plant2",
+  "stats": {
+   "movieClip": [
+    "Plant_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant2\" group=\"Terrain\" layer=\"110\" name=\"Plant2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_3",
+  "stats": {
+   "movieClip": [
+    "Plant_3"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_3\" group=\"Terrain\" layer=\"110\" name=\"Plant_3\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_3\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_01",
+  "stats": {
+   "movieClip": [
+    "Grass_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_01\" group=\"Terrain\" layer=\"101\" name=\"Grass_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_02",
+  "stats": {
+   "movieClip": [
+    "Grass_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_02\" group=\"Terrain\" layer=\"101\" name=\"Grass_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_03",
+  "stats": {
+   "movieClip": [
+    "Grass_03"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_03\" group=\"Terrain\" layer=\"101\" name=\"Grass_03\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_03\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_04",
+  "stats": {
+   "movieClip": [
+    "Grass_04"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_04\" group=\"Terrain\" layer=\"101\" name=\"Grass_04\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_04\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_1_1",
+  "stats": {
+   "movieClip": [
+    "Trees_1_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_1_1\" group=\"Terrain\" layer=\"111\" name=\"Trees_1_1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_1_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_2_1",
+  "stats": {
+   "movieClip": [
+    "Trees_2_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_2_1\" group=\"Terrain\" layer=\"111\" name=\"Trees_2_1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_2_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_1",
+  "stats": {
+   "movieClip": [
+    "Trees_3_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_1\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_1_clone\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_01",
+  "stats": {
+   "movieClip": [
+    "Stones_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_01\" group=\"Terrain\" layer=\"109\" name=\"Stones_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_02",
+  "stats": {
+   "movieClip": [
+    "Stones_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_02\" group=\"Terrain\" layer=\"109\" name=\"Stones_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_1_2",
+  "stats": {
+   "movieClip": [
+    "Trees_1_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_1_2\" group=\"Terrain\" layer=\"111\" name=\"Trees_1_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_1_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_1_3",
+  "stats": {
+   "movieClip": [
+    "Trees_1_3"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_1_3\" group=\"Terrain\" layer=\"111\" name=\"Trees_1_3\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_1_3\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_1_4",
+  "stats": {
+   "movieClip": [
+    "Trees_1_4"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_1_4\" group=\"Terrain\" layer=\"111\" name=\"Trees_1_4\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_1_4\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_1_5",
+  "stats": {
+   "movieClip": [
+    "Trees_1_5"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_1_5\" group=\"Terrain\" layer=\"111\" name=\"Trees_1_5\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_1_5\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_2_2",
+  "stats": {
+   "movieClip": [
+    "Trees_2_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_2_2\" group=\"Terrain\" layer=\"111\" name=\"Trees_2_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_2_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Ravine_01",
+  "stats": {
+   "movieClip": [
+    "Ravine_01"
+   ],
+   "points": [
+    "-14.21347291761495 -15.97769685935367,55.882111970869346 18.159763313609343,-11.937642239417386 56.84888484296755"
+   ]
+  },
+  "xml": "<template friendlyName=\"Ravine_01\" group=\"Terrain\" layer=\"112\" name=\"Ravine_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Ravine_01\"/>\n\t\t</graphic>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-14.21347291761495 -15.97769685935367,55.882111970869346 18.159763313609343,-11.937642239417386 56.84888484296755\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "Stones_04",
+  "stats": {
+   "movieClip": [
+    "Stones_04"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_04\" group=\"Terrain\" layer=\"109\" name=\"Stones_04\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_04\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_05",
+  "stats": {
+   "movieClip": [
+    "Stones_05"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_05\" group=\"Terrain\" layer=\"109\" name=\"Stones_05\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_05\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_06",
+  "stats": {
+   "movieClip": [
+    "Stones_06"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_06\" group=\"Terrain\" layer=\"109\" name=\"Stones_06\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_06\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Rock_01",
+  "stats": {
+   "movieClip": [
+    "Rock_01"
+   ],
+   "points": [
+    "-130 0,0 -120,130 -50,130 0,0 20,0 100,-40 100"
+   ]
+  },
+  "xml": "<template friendlyName=\"Rock_01\" group=\"Terrain\" layer=\"109\" name=\"Rock_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Rock_01\"/>\n\t\t</graphic>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-130 0,0 -120,130 -50,130 0,0 20,0 100,-40 100\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "Grass_05",
+  "stats": {
+   "movieClip": [
+    "Grass_05"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_05\" group=\"Terrain\" layer=\"101\" name=\"Grass_05\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_05\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Rock_02",
+  "stats": {
+   "movieClip": [
+    "Rock_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Rock_02\" group=\"Terrain\" layer=\"109\" name=\"Rock_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Rock_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Rock_03",
+  "stats": {
+   "movieClip": [
+    "Rock_03"
+   ]
+  },
+  "xml": "<template friendlyName=\"Rock_03\" group=\"Terrain\" layer=\"109\" name=\"Rock_03\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Rock_03\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Rock_04",
+  "stats": {
+   "movieClip": [
+    "Rock_04"
+   ]
+  },
+  "xml": "<template friendlyName=\"Rock_04\" group=\"Terrain\" layer=\"109\" name=\"Rock_04\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Rock_04\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Rock_05",
+  "stats": {
+   "movieClip": [
+    "Rock_05"
+   ]
+  },
+  "xml": "<template friendlyName=\"Rock_05\" group=\"Terrain\" layer=\"109\" name=\"Rock_05\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Rock_05\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Explosion1",
+  "stats": {
+   "movieClip": [
+    "Explosion1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion1\" group=\"Weapons\" layer=\"160\" name=\"Explosion1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion1\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Explosion0",
+  "stats": {
+   "movieClip": [
+    "Explosion0"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion0\" group=\"Weapons\" layer=\"160\" name=\"Explosion0\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion0\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Grass_05",
+  "stats": {
+   "movieClip": [
+    "Grass_05"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_05\" group=\"Terrain\" layer=\"101\" name=\"Grass_05\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_05\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Map_level_01",
+  "stats": {
+   "bitmap": [
+    "Map_level_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Map_level_01\" group=\"Terrain\" layer=\"101\" name=\"Map_level_01\">\n\t\t<graphic className=\"FGKit.Graphics::StaticBitmapGraphic\">\n\t\t\t<properties bitmap=\"Map_level_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "FastBullet_Upg_01",
+  "stats": {
+   "movieClip": [
+    "Bullet1_2"
+   ],
+   "bias": [
+    "0.05"
+   ],
+   "damage": [
+    "45"
+   ],
+   "explosionTemplate": [
+    "Blood_0,Blood_1,Blood_2"
+   ],
+   "speed": [
+    "1000"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastBullet_Upg_01\" group=\"Weapons\" layer=\"140\" name=\"FastBullet_Upg_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet1_2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.05\" damage=\"45\" explosionTemplate=\"Blood_0,Blood_1,Blood_2\" speed=\"1000\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "FastBullet_Upg_02",
+  "stats": {
+   "movieClip": [
+    "Bullet1_3"
+   ],
+   "bias": [
+    "0.05"
+   ],
+   "damage": [
+    "60"
+   ],
+   "explosionTemplate": [
+    "Blood_0,Blood_1,Blood_2"
+   ],
+   "speed": [
+    "1200"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastBullet_Upg_02\" group=\"Weapons\" layer=\"140\" name=\"FastBullet_Upg_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet1_3\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.05\" damage=\"60\" explosionTemplate=\"Blood_0,Blood_1,Blood_2\" speed=\"1200\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HeavyBullet_Upg_01",
+  "stats": {
+   "movieClip": [
+    "Bullet2_2"
+   ],
+   "damage": [
+    "1200"
+   ],
+   "explosionTemplate": [
+    "Explosion1"
+   ],
+   "speed": [
+    "500"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyBullet_Upg_01\" group=\"Weapons\" layer=\"140\" name=\"HeavyBullet_Upg_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet2_2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties damage=\"1200\" explosionTemplate=\"Explosion1\" speed=\"500\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HeavyBullet_Upg_02",
+  "stats": {
+   "movieClip": [
+    "Bullet2_3"
+   ],
+   "damage": [
+    "1600"
+   ],
+   "explosionTemplate": [
+    "Explosion1"
+   ],
+   "speed": [
+    "500"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyBullet_Upg_02\" group=\"Weapons\" layer=\"140\" name=\"HeavyBullet_Upg_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet2_3\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties damage=\"1600\" explosionTemplate=\"Explosion1\" speed=\"500\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketBullet_Upg_01",
+  "stats": {
+   "movieClip": [
+    "Bullet3_2"
+   ],
+   "bias": [
+    "0.01"
+   ],
+   "damage": [
+    "3000"
+   ],
+   "damageRadius": [
+    "20"
+   ],
+   "explosionTemplate": [
+    "Explosion2"
+   ],
+   "speed": [
+    "250"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketBullet_Upg_01\" group=\"Weapons\" layer=\"140\" name=\"RocketBullet_Upg_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet3_2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.01\" damage=\"3000\" damageRadius=\"20\" explosionTemplate=\"Explosion2\" speed=\"250\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketBullet_Upg_02",
+  "stats": {
+   "movieClip": [
+    "Bullet3_3"
+   ],
+   "bias": [
+    "0.01"
+   ],
+   "damage": [
+    "4000"
+   ],
+   "damageRadius": [
+    "20"
+   ],
+   "explosionTemplate": [
+    "Explosion2"
+   ],
+   "speed": [
+    "250"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketBullet_Upg_02\" group=\"Weapons\" layer=\"140\" name=\"RocketBullet_Upg_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Bullet3_3\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::BulletBehaviour\">\n\t\t\t<properties bias=\"0.01\" damage=\"4000\" damageRadius=\"20\" explosionTemplate=\"Explosion2\" speed=\"250\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "MidEnemy",
+  "stats": {
+   "movieClip": [
+    "Bug_02"
+   ],
+   "life": [
+    "700"
+   ],
+   "speed": [
+    "30"
+   ],
+   "damage": [
+    "12"
+   ]
+  },
+  "xml": "<template friendlyName=\"MidEnemy\" group=\"Enemies\" layer=\"130\" name=\"MidEnemy\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_02\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"700\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties speed=\"30\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"12\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Terrain",
+  "stats": {
+   "blendMap": [
+    "ExampleBlendMap"
+   ],
+   "energyMap": [
+    "TerrainMap2"
+   ],
+   "groundMap": [
+    "TerrainMap1"
+   ]
+  },
+  "xml": "<template entityName=\"terrain\" friendlyName=\"Terrain\" group=\"Terrain\" layer=\"100\" name=\"Terrain\">\n\t\t<graphic className=\"ColonyCommon::TerrainGraphic\">\n\t\t\t<properties blendMap=\"ExampleBlendMap\" energyMap=\"TerrainMap2\" groundMap=\"TerrainMap1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Damage",
+  "stats": {
+   "fontColor": [
+    "-16711936"
+   ],
+   "fontSize": [
+    "12"
+   ],
+   "text": [
+    "2000"
+   ],
+   "timeout": [
+    "2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Damage\" group=\"Weapons\" layer=\"170\" name=\"Damage\">\n\t\t<graphic className=\"FGKit.Graphics::TextGraphic\">\n\t\t\t<properties fontColor=\"-16711936\" fontSize=\"12\" text=\"2000\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::LifeTimeBehaviour\">\n\t\t\t<properties timeout=\"2\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HexaGrid",
+  "stats": {},
+  "xml": "<template entityName=\"hexaGrid\" friendlyName=\"HexaGrid\" group=\"Terrain\" layer=\"115\" name=\"HexaGrid\" visible=\"false\">\n\t\t<graphic className=\"ColonyCommon::HexaGridGraphic\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_01",
+  "stats": {
+   "movieClip": [
+    "Bug_01"
+   ],
+   "life": [
+    "187"
+   ],
+   "attackDistance": [
+    "23"
+   ],
+   "speed": [
+    "40"
+   ],
+   "damage": [
+    "7"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_01\" group=\"Enemies\" layer=\"125\" name=\"Enemy_01\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_01\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"187\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"23\" speed=\"40\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"7\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_02",
+  "stats": {
+   "movieClip": [
+    "Bug_08"
+   ],
+   "life": [
+    "225"
+   ],
+   "attackDistance": [
+    "26"
+   ],
+   "speed": [
+    "40"
+   ],
+   "damage": [
+    "10"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_02\" group=\"Enemies\" layer=\"126\" name=\"Enemy_02\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_08\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"225\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"26\" speed=\"40\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"10\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_03",
+  "stats": {
+   "movieClip": [
+    "Bug_04"
+   ],
+   "life": [
+    "395"
+   ],
+   "attackDistance": [
+    "30"
+   ],
+   "speed": [
+    "37"
+   ],
+   "attackFrame": [
+    "8"
+   ],
+   "damage": [
+    "15"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_03\" group=\"Enemies\" layer=\"127\" name=\"Enemy_03\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_04\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"395\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"30\" speed=\"37\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties attackFrame=\"8\" damage=\"15\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_04",
+  "stats": {
+   "movieClip": [
+    "Bug_05"
+   ],
+   "life": [
+    "853"
+   ],
+   "attackDistance": [
+    "42"
+   ],
+   "speed": [
+    "33"
+   ],
+   "attackInterval": [
+    "0.3"
+   ],
+   "damage": [
+    "7"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_04\" group=\"Enemies\" layer=\"128\" name=\"Enemy_04\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_05\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"853\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"42\" speed=\"33\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties attackInterval=\"0.3\" damage=\"7\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_05",
+  "stats": {
+   "movieClip": [
+    "Bug_06"
+   ],
+   "life": [
+    "2091"
+   ],
+   "attackDistance": [
+    "32"
+   ],
+   "speed": [
+    "31"
+   ],
+   "damage": [
+    "35"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_05\" group=\"Enemies\" layer=\"129\" name=\"Enemy_05\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_06\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"2091\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"32\" speed=\"31\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"35\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_06",
+  "stats": {
+   "movieClip": [
+    "Bug_02"
+   ],
+   "life": [
+    "5434"
+   ],
+   "attackDistance": [
+    "40"
+   ],
+   "speed": [
+    "30"
+   ],
+   "attackInterval": [
+    "0.1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_06\" group=\"Enemies\" layer=\"130\" name=\"Enemy_06\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_02\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"5434\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"40\" speed=\"30\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties attackInterval=\"0.1\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_07",
+  "stats": {
+   "movieClip": [
+    "Bug_07"
+   ],
+   "life": [
+    "14460"
+   ],
+   "attackDistance": [
+    "45"
+   ],
+   "speed": [
+    "23"
+   ],
+   "damage": [
+    "79"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_07\" group=\"Enemies\" layer=\"131\" name=\"Enemy_07\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_07\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"14460\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"45\" speed=\"23\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties damage=\"79\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_08",
+  "stats": {
+   "movieClip": [
+    "Bug_03"
+   ],
+   "life": [
+    "38828"
+   ],
+   "attackDistance": [
+    "55"
+   ],
+   "speed": [
+    "20"
+   ],
+   "attackInterval": [
+    "0.3"
+   ],
+   "damage": [
+    "40"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_08\" group=\"Enemies\" layer=\"132\" name=\"Enemy_08\">\n\t\t<graphic className=\"ColonyCommon::EnemyGraphic\">\n\t\t\t<properties movieClip=\"Bug_03\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"38828\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyWalkBehaviour\">\n\t\t\t<properties attackDistance=\"55\" speed=\"20\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::EnemyFightBehaviour\">\n\t\t\t<properties attackInterval=\"0.3\" damage=\"40\"/>\n\t\t</behaviour>\n\t\t<behaviour className=\"ColonyCommon::WeaponTargetBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_01_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_01_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_01_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_01_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_01_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "ShootingObstacle",
+  "stats": {
+   "cacheAsBitmap": [
+    "false"
+   ],
+   "fillColor": [
+    "1727987712"
+   ],
+   "lineColor": [
+    "-65536"
+   ],
+   "lineWidth": [
+    "2"
+   ],
+   "points": [
+    "0 0,100 0,100 100,0 100"
+   ]
+  },
+  "xml": "<template friendlyName=\"ShootingObstacle\" group=\"Weapons\" layer=\"160\" name=\"WeaponCoverage\" visible=\"false\">\n\t\t<graphic className=\"FGKit.Graphics::ShapeGraphic\">\n\t\t\t<properties cacheAsBitmap=\"false\" fillColor=\"1727987712\" lineColor=\"-65536\" lineWidth=\"2\" points=\"0 0,100 0,100 100,0 100\"/>\n\t\t</graphic>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\"/>\n\t</template>"
+ },
+ {
+  "name": "YellowGlow",
+  "stats": {
+   "blendMode": [
+    "add"
+   ],
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "YellowGlow"
+   ]
+  },
+  "xml": "<template friendlyName=\"YellowGlow\" group=\"Weapons\" layer=\"159\" name=\"YellowGlow\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties blendMode=\"add\" cyclic=\"false\" movieClip=\"YellowGlow\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "BlueGlow",
+  "stats": {
+   "blendMode": [
+    "add"
+   ],
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "BlueGlow"
+   ]
+  },
+  "xml": "<template friendlyName=\"BlueGlow\" group=\"Weapons\" layer=\"159\" name=\"BlueGlow\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties blendMode=\"add\" cyclic=\"false\" movieClip=\"BlueGlow\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "FastWeapon1",
+  "stats": {
+   "movieClip": [
+    "FastWeapon1"
+   ],
+   "shootFrames": [
+    "2 3,4 5"
+   ],
+   "life": [
+    "300"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastWeapon1\" group=\"Weapons\" layer=\"120\" name=\"FastWeapon1\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"FastWeapon1\" shootFrames=\"2 3,4 5\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "FastWeapon2",
+  "stats": {
+   "movieClip": [
+    "FastWeapon2"
+   ],
+   "shootFrames": [
+    "2 3,4 5"
+   ],
+   "life": [
+    "300"
+   ]
+  },
+  "xml": "<template friendlyName=\"FastWeapon2\" group=\"Weapons\" layer=\"120\" name=\"FastWeapon2\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"FastWeapon2\" shootFrames=\"2 3,4 5\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HeavyWeapon1",
+  "stats": {
+   "movieClip": [
+    "HeavyWeapon1"
+   ],
+   "shootFrames": [
+    "2 6"
+   ],
+   "life": [
+    "350"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyWeapon1\" group=\"Weapons\" layer=\"120\" name=\"HeavyWeapon1\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"HeavyWeapon1\" shootFrames=\"2 6\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"350\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "HeavyWeapon2",
+  "stats": {
+   "movieClip": [
+    "HeavyWeapon2"
+   ],
+   "shootFrames": [
+    "2 6"
+   ],
+   "life": [
+    "350"
+   ]
+  },
+  "xml": "<template friendlyName=\"HeavyWeapon2\" group=\"Weapons\" layer=\"120\" name=\"HeavyWeapon2\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"HeavyWeapon2\" shootFrames=\"2 6\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"350\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketWeapon1",
+  "stats": {
+   "movieClip": [
+    "RocketWeapon1"
+   ],
+   "life": [
+    "200"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketWeapon1\" group=\"Weapons\" layer=\"120\" name=\"RocketWeapon1\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"RocketWeapon1\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"200\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "RocketWeapon2",
+  "stats": {
+   "movieClip": [
+    "RocketWeapon2"
+   ],
+   "life": [
+    "200"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketWeapon2\" group=\"Weapons\" layer=\"120\" name=\"RocketWeapon2\">\n\t\t<graphic className=\"ColonyCommon::WeaponGraphic\">\n\t\t\t<properties movieClip=\"RocketWeapon2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::WeaponBehaviour\"/>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"200\"/>\n\t\t</behaviour>\n\t</template>"
+ },
+ {
+  "name": "Plant_1_2",
+  "stats": {
+   "movieClip": [
+    "Plant_1_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1_2\" group=\"Terrain\" layer=\"110\" name=\"Plant_1_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_1_3",
+  "stats": {
+   "movieClip": [
+    "Plant_1_3"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1_3\" group=\"Terrain\" layer=\"110\" name=\"Plant_1_3\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1_3\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_3_1",
+  "stats": {
+   "movieClip": [
+    "Plant_3_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_3_1\" group=\"Terrain\" layer=\"110\" name=\"Plant_3_1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_3_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_3_2",
+  "stats": {
+   "movieClip": [
+    "Plant_3_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_3_2\" group=\"Terrain\" layer=\"110\" name=\"Plant_3_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_3_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_2_1",
+  "stats": {
+   "movieClip": [
+    "Plant_2_1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_2_1\" group=\"Terrain\" layer=\"110\" name=\"Plant_2_1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_2_1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_2_2",
+  "stats": {
+   "movieClip": [
+    "Plant_2_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_2_2\" group=\"Terrain\" layer=\"110\" name=\"Plant_2_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_2_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_2",
+  "stats": {
+   "movieClip": [
+    "Trees_3_2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_2\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_2\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_3",
+  "stats": {
+   "movieClip": [
+    "Trees_3_3"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_3\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_3\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_3\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_01",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_01\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_02",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_02\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_03",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_03"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_03\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_03\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_03\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_04",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_04"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_04\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_04\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_04\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_05",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_05"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_05\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_05\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_05\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_06",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_06"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_06\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_06\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_06\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_fg_07",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_fg_07"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_fg_07\" group=\"Terrain\" layer=\"108\" name=\"Sm_stones_fg_07\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_fg_07\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Enemy_02_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_08_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_02_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_02_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_08_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_03_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_04_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_03_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_03_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_04_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_04_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_05_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_04_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_04_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_05_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_05_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_06_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_05_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_05_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_06_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_06_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_02_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_06_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_06_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_02_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_07_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_07_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_07_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_07_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_07_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Enemy_08_corpse",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "Bug_03_Death"
+   ]
+  },
+  "xml": "<template friendlyName=\"Enemy_08_corpse\" group=\"Enemies\" layer=\"117\" name=\"Enemy_08_corpse\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"Bug_03_Death\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::CorpseBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Explosion3",
+  "stats": {
+   "movieClip": [
+    "Explosion3"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion3\" group=\"Weapons\" layer=\"160\" name=\"Explosion3\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion3\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Explosion4",
+  "stats": {
+   "movieClip": [
+    "Explosion4"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion4\" group=\"Weapons\" layer=\"160\" name=\"Explosion4\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion4\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_01",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_01\" group=\"Terrain\" layer=\"109\" name=\"Sm_stones_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "MoneySource1",
+  "stats": {
+   "movieClip": [
+    "Miner_Upg_01"
+   ],
+   "life": [
+    "300"
+   ],
+   "points": [
+    "-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"
+   ]
+  },
+  "xml": "<template friendlyName=\"MoneySource1\" group=\"Buildings\" layer=\"120\" name=\"MoneySource1\">\n\t\t<graphic className=\"ColonyCommon::BuildingGraphic\">\n\t\t\t<properties movieClip=\"Miner_Upg_01\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "MoneySource2",
+  "stats": {
+   "movieClip": [
+    "Miner_Upg_02"
+   ],
+   "life": [
+    "300"
+   ],
+   "points": [
+    "-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366"
+   ]
+  },
+  "xml": "<template friendlyName=\"MoneySource2\" group=\"Buildings\" layer=\"120\" name=\"MoneySource2\">\n\t\t<graphic className=\"ColonyCommon::BuildingGraphic\">\n\t\t\t<properties movieClip=\"Miner_Upg_02\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::LifeBehaviour\">\n\t\t\t<properties life=\"300\"/>\n\t\t</behaviour>\n\t\t<collision shapeClassName=\"FGKit.Shapes::PolygonShape\">\n\t\t\t<properties points=\"-13.837971628875309 4.808894862009197,9.59365783895737 -8.118900706450177,47.29972824696398 25.277904512069934,-10.875351811103371 52.210811946360366\"/>\n\t\t</collision>\n\t</template>"
+ },
+ {
+  "name": "Stones_07",
+  "stats": {
+   "movieClip": [
+    "Stones_07"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_07\" group=\"Terrain\" layer=\"109\" name=\"Stones_07\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_07\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_08",
+  "stats": {
+   "movieClip": [
+    "Stones_08"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_08\" group=\"Terrain\" layer=\"109\" name=\"Stones_08\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_08\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_stones_02",
+  "stats": {
+   "movieClip": [
+    "Sm_stones_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_stones_02\" group=\"Terrain\" layer=\"109\" name=\"Sm_stones_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_stones_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Explosion_Building",
+  "stats": {
+   "movieClip": [
+    "Explosion_Building"
+   ]
+  },
+  "xml": "<template friendlyName=\"Explosion_Building\" group=\"Weapons\" layer=\"160\" name=\"Explosion_Building\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Explosion_Building\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Blood_0",
+  "stats": {
+   "movieClip": [
+    "Blood0"
+   ]
+  },
+  "xml": "<template friendlyName=\"Blood_0\" group=\"Weapons\" layer=\"160\" name=\"Blood_0\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Blood0\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Blood_1",
+  "stats": {
+   "movieClip": [
+    "Blood1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Blood_1\" group=\"Weapons\" layer=\"160\" name=\"Blood_1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Blood1\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Blood_2",
+  "stats": {
+   "movieClip": [
+    "Blood2"
+   ]
+  },
+  "xml": "<template friendlyName=\"Blood_2\" group=\"Weapons\" layer=\"160\" name=\"Blood_2\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Blood2\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry_01",
+  "stats": {
+   "movieClip": [
+    "Grass_dry_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry_01\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry_02",
+  "stats": {
+   "movieClip": [
+    "Grass_dry_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry_02\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry_03",
+  "stats": {
+   "movieClip": [
+    "Grass_dry_03"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry_03\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry_03\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry_03\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_grass_01",
+  "stats": {
+   "movieClip": [
+    "Sm_grass_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_grass_01\" group=\"Terrain\" layer=\"101\" name=\"Sm_grass_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_grass_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Sm_grass_02",
+  "stats": {
+   "movieClip": [
+    "Sm_grass_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Sm_grass_02\" group=\"Terrain\" layer=\"101\" name=\"Sm_grass_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Sm_grass_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "GotMoney",
+  "stats": {
+   "cyclic": [
+    "false"
+   ]
+  },
+  "xml": "<template friendlyName=\"GotMoney\" group=\"Buildings\" layer=\"165\" name=\"GotMoney\">\n\t\t<graphic className=\"ColonyCommon::GotMoneyGraphic\">\n\t\t\t<properties cyclic=\"false\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"FGKit.Behaviours::RemoveOnLastFrameBehaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "RocketSmoke",
+  "stats": {
+   "cyclic": [
+    "false"
+   ],
+   "movieClip": [
+    "RocketSmoke"
+   ]
+  },
+  "xml": "<template friendlyName=\"RocketSmoke\" group=\"Weapons\" layer=\"139\" name=\"RocketSmoke\" updateOrder=\"1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties cyclic=\"false\" movieClip=\"RocketSmoke\"/>\n\t\t</graphic>\n\t\t<behaviour className=\"ColonyCommon::RocketSmokeBheaviour\"/>\n\t</template>"
+ },
+ {
+  "name": "Stones_09",
+  "stats": {
+   "movieClip": [
+    "Stones_09"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_09\" group=\"Terrain\" layer=\"109\" name=\"Stones_09\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_09\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry2_01",
+  "stats": {
+   "movieClip": [
+    "Grass_dry2_01"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry2_01\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry2_01\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry2_01\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry2_02",
+  "stats": {
+   "movieClip": [
+    "Grass_dry2_02"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry2_02\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry2_02\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry2_02\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Grass_dry2_03",
+  "stats": {
+   "movieClip": [
+    "Grass_dry2_03"
+   ]
+  },
+  "xml": "<template friendlyName=\"Grass_dry2_03\" group=\"Terrain\" layer=\"101\" name=\"Grass_dry2_03\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Grass_dry2_03\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_10",
+  "stats": {
+   "movieClip": [
+    "Stones_10"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_10\" group=\"Terrain\" layer=\"109\" name=\"Stones_10\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_10\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_1_v1",
+  "stats": {
+   "movieClip": [
+    "Plant_1_v1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1_v1\" group=\"Terrain\" layer=\"110\" name=\"Plant_1_v1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1_v1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_1_2_v1",
+  "stats": {
+   "movieClip": [
+    "Plant_1_2_v1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1_2_v1\" group=\"Terrain\" layer=\"110\" name=\"Plant_1_2_v1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1_2_v1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Plant_1_3_v1",
+  "stats": {
+   "movieClip": [
+    "Plant_1_3_v1"
+   ]
+  },
+  "xml": "<template friendlyName=\"Plant_1_3_v1\" group=\"Terrain\" layer=\"110\" name=\"Plant_1_3_v1\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Plant_1_3_v1\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_11",
+  "stats": {
+   "movieClip": [
+    "Stones_11"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_11\" group=\"Terrain\" layer=\"109\" name=\"Stones_11\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_11\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_12",
+  "stats": {
+   "movieClip": [
+    "Stones_12"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_12\" group=\"Terrain\" layer=\"109\" name=\"Stones_12\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_12\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_13",
+  "stats": {
+   "movieClip": [
+    "Stones_13"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_13\" group=\"Terrain\" layer=\"109\" name=\"Stones_13\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_13\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_14",
+  "stats": {
+   "movieClip": [
+    "Stones_14"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_14\" group=\"Terrain\" layer=\"109\" name=\"Stones_14\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_14\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_15",
+  "stats": {
+   "movieClip": [
+    "Stones_15"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_15\" group=\"Terrain\" layer=\"109\" name=\"Stones_15\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_15\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_16",
+  "stats": {
+   "movieClip": [
+    "Stones_16"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_16\" group=\"Terrain\" layer=\"109\" name=\"Stones_16\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_16\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_17",
+  "stats": {
+   "movieClip": [
+    "Stones_17"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_17\" group=\"Terrain\" layer=\"109\" name=\"Stones_17\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_17\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_18",
+  "stats": {
+   "movieClip": [
+    "Stones_18"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_18\" group=\"Terrain\" layer=\"109\" name=\"Stones_18\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_18\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_19",
+  "stats": {
+   "movieClip": [
+    "Stones_19"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_19\" group=\"Terrain\" layer=\"109\" name=\"Stones_19\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_19\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_20",
+  "stats": {
+   "movieClip": [
+    "Stones_20"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_20\" group=\"Terrain\" layer=\"109\" name=\"Stones_20\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_20\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_21",
+  "stats": {
+   "movieClip": [
+    "Stones_21"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_21\" group=\"Terrain\" layer=\"109\" name=\"Stones_21\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_21\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_22",
+  "stats": {
+   "movieClip": [
+    "Stones_22"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_22\" group=\"Terrain\" layer=\"109\" name=\"Stones_22\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_22\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "text",
+  "stats": {
+   "text": [
+    "Sorry, this level is intentionally replaced by a stub in FGL version of the game"
+   ]
+  },
+  "xml": "<template friendlyName=\"text\" group=\"Buildings\" layer=\"100\" name=\"text\">\n\t\t<graphic className=\"FGKit.Graphics::TextGraphic\">\n\t\t\t<properties text=\"Sorry, this level is intentionally replaced by a stub in FGL version of the game\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_23",
+  "stats": {
+   "movieClip": [
+    "Stones_23"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_23\" group=\"Terrain\" layer=\"109\" name=\"Stones_23\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_23\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_24",
+  "stats": {
+   "movieClip": [
+    "Stones_24"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_24\" group=\"Terrain\" layer=\"109\" name=\"Stones_24\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_24\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_25",
+  "stats": {
+   "movieClip": [
+    "Stones_25"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_25\" group=\"Terrain\" layer=\"109\" name=\"Stones_25\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_25\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_26",
+  "stats": {
+   "movieClip": [
+    "Stones_26"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_26\" group=\"Terrain\" layer=\"109\" name=\"Stones_26\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_26\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Stones_27",
+  "stats": {
+   "movieClip": [
+    "Stones_27"
+   ]
+  },
+  "xml": "<template friendlyName=\"Stones_27\" group=\"Terrain\" layer=\"109\" name=\"Stones_27\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Stones_27\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_1_yellow",
+  "stats": {
+   "movieClip": [
+    "Trees_3_1_yellow"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_1_yellow\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_1_yellow\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_1_yellow\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_2_yellow",
+  "stats": {
+   "movieClip": [
+    "Trees_3_2_yellow"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_2_yellow\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_2_yellow\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_2_yellow\"/>\n\t\t</graphic>\n\t</template>"
+ },
+ {
+  "name": "Trees_3_3_yellow",
+  "stats": {
+   "movieClip": [
+    "Trees_3_3_yellow"
+   ]
+  },
+  "xml": "<template friendlyName=\"Trees_3_3_yellow\" group=\"Terrain\" layer=\"111\" name=\"Trees_3_3_yellow\">\n\t\t<graphic className=\"FGKit.Graphics::MultiCachedMCGraphic\">\n\t\t\t<properties movieClip=\"Trees_3_3_yellow\"/>\n\t\t</graphic>\n\t</template>"
+ }
+]
