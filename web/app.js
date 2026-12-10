@@ -76,6 +76,9 @@
     about: document.getElementById('pane-about')
   };
 
+  var ASSET_VER = '?v=3';
+  function asset(u) { return u + ASSET_VER; }
+
   function fmt(n) {
     if (n === null || n === undefined) return '—';
     if (typeof n === 'number') {
@@ -95,11 +98,13 @@
     var head = document.createElement('div');
     head.className = 'turret-head';
     head.innerHTML =
-      '<img alt="' + t.name + '" src="' + t.levels[0].image + '">' +
+      '<img alt="' + t.name + '" src="' + asset(t.levels[0].image) + '">' +
       '<div class="turret-title"><h3>' + t.name + '</h3><div class="en">' + t.en + '</div>' +
       '<span class="tag' + (t.support ? ' support' : '') + '">' + t.tag + '</span>' +
       '<div class="unlock">' + t.unlock + '</div></div>';
     card.appendChild(head);
+    // Preload every level image so switching levels is instant (no stale frame).
+    t.levels.forEach(function (lv) { var im = new Image(); im.src = asset(lv.image); });
 
     var desc = document.createElement('p');
     desc.className = 'desc';
@@ -116,7 +121,8 @@
 
     function applyLevel(idx) {
       var lv = t.levels[idx];
-      head.querySelector('img').src = lv.image;
+      var headImg = head.querySelector('img');
+      headImg.src = asset(lv.image);
       tabs.querySelectorAll('.lv-btn').forEach(function (b, i) {
         b.classList.toggle('active', i === idx);
       });
@@ -170,7 +176,7 @@
     }
 
     card.innerHTML =
-      '<img alt="' + e.name + '" src="' + e.image + '">' +
+      '<img alt="' + e.name + '" src="' + asset(e.image) + '">' +
       '<h3>' + e.name + '</h3>' +
       '<div class="en">' + e.en + '</div>' +
       '<div class="chips">' +
@@ -187,6 +193,7 @@
   function buildCodex() {
     var data = window.CODEX_DATA;
     if (!data) return;
+    data.enemies.forEach(function (e) { var im = new Image(); im.src = asset(e.image); });
     var tg = document.getElementById('turret-grid');
     var eg = document.getElementById('enemy-grid');
     data.turrets.forEach(function (t) { tg.appendChild(renderTurret(t)); });
